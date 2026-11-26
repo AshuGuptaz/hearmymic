@@ -14,7 +14,7 @@ const t = ui[locale];
 const localized = pagesFor(locale);
 const byGroup = (group: PageGroup) => localized.filter((p) => p.group === group);
 // Only show groups that have pages in this language.
-const groups = (['test', 'platform', 'device', 'fix'] as PageGroup[]).filter((g) => byGroup(g).length > 0);
+const groups = (['test', 'speaker', 'platform', 'device', 'fix'] as PageGroup[]).filter((g) => byGroup(g).length > 0);
 const label = (g: PageGroup) => groupLabels[locale][g];
 const utilityLabels: Record<string, string> = {
   '/about': t.utility.about,

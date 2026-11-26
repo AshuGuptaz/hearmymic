@@ -1,4 +1,4 @@
-export type PageGroup = 'test' | 'platform' | 'device' | 'fix';
+export type PageGroup = 'test' | 'speaker' | 'platform' | 'device' | 'fix';
 
 export interface Step {
   title: string;
@@ -22,7 +22,7 @@ export interface PageData {
   slug: string;
   group: PageGroup;
   /** Which tool variant to embed. */
-  tool: 'mic' | 'camera';
+  tool: 'mic' | 'camera' | 'speaker';
   /** Short label for navigation, breadcrumbs and "Related tests". */
   nav: string;
   /** One line shown on related cards. */

@@ -13,9 +13,7 @@ export const site = {
 } as const;
 
 /** Pages that are planned but not built yet. Shown in navigation as "Soon". */
-export const comingSoon = [
-  { label: 'Speaker test', path: '/speaker-test' },
-];
+export const comingSoon: { label: string; path: string }[] = [];
 
 export const utilityLinks = [
   { label: 'About', href: '/about' },

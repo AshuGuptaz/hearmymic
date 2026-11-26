@@ -20,9 +20,13 @@ const items = [
   { slug: 'hear-yourself-mic-test', label: t.nav.hearYourself },
   { slug: 'webcam-and-mic-test', label: t.nav.webcam },
   { slug: 'fix/mic-not-working', label: t.nav.fix },
+  // Shown from the xl breakpoint up in the desktop bar, always in the mobile menu.
+  { slug: 'speaker-test', label: t.comingSoon.speaker, wide: true },
 ];
 // Only link to pages that exist in this language.
-const links = items.filter((i) => hasTranslation(locale, i.slug)).map((i) => ({ label: i.label, href: pathFor(locale, i.slug) }));
+const links = items
+  .filter((i) => hasTranslation(locale, i.slug))
+  .map((i) => ({ label: i.label, href: pathFor(locale, i.slug), wide: 'wide' in i && i.wide }));
 const comingSoonLabels: Record<string, string> = { '/webcam-test': t.comingSoon.webcam, '/speaker-test': t.comingSoon.speaker };
 const current = (href: string) => (href === path ? 'page' : undefined);
 ---
@@ -38,7 +42,7 @@ const current = (href: string) => (href === path ? 'page' : undefined);
       <ul class="flex items-center gap-1 text-[0.9375rem] font-medium">
         {
           links.map((l) => (
-            <li>
+            <li class={l.wide ? 'hidden xl:block' : undefined}>
               <a
                 href={l.href}
                 aria-current={current(l.href)}

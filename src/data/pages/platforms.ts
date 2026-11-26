@@ -264,7 +264,7 @@ export const platforms: PageData[] = [
     introTitle: "Test your iPhone microphone in the browser",
     intro: [
       "If people say you sound muffled on calls, or voice messages come out silent, a quick test tells you whether your iPhone’s microphone is the problem. This page works in Safari and in other iPhone browsers with nothing to install.",
-      "An iPhone has more than one microphone: one at the bottom next to the charging port, one at the front near the earpiece, and one at the back by the camera. A browser test usually uses the bottom one, which is the mic that matters for regular phone calls and voice messages.",
+      "An iPhone has more than one microphone: one at the bottom next to the charging port, one at the front near the earpiece, and one at the back by the camera. A browser test usually uses the bottom one, which is the mic that matters for regular phone calls and voice messages. To check the sound coming out of your phone as well, use the [iPhone speaker test](/iphone-speaker-test).",
     ],
     stepsTitle: "How to test the mic on your iPhone",
     steps: [

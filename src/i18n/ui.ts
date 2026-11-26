@@ -1303,12 +1303,12 @@ export const ui: Record<Locale, Ui> = { en, es, fr, de, pt, ja, ko, it };
 
 /** Footer column headings per language. */
 export const groupLabels: Record<Locale, Record<PageGroup, string>> = {
-  en: { test: 'Mic tests', platform: 'Meeting and chat apps', device: 'Devices', fix: 'Troubleshooting' },
-  es: { test: 'Tests de micrófono', platform: 'Apps de reuniones y chat', device: 'Dispositivos', fix: 'Solución de problemas' },
-  fr: { test: 'Tests de micro', platform: 'Applis de réunion et de chat', device: 'Appareils', fix: 'Dépannage' },
-  de: { test: 'Mikrofontests', platform: 'Meeting- und Chat-Apps', device: 'Geräte', fix: 'Fehlerbehebung' },
-  pt: { test: 'Testes de microfone', platform: 'Apps de reunião e chat', device: 'Dispositivos', fix: 'Solução de problemas' },
-  ja: { test: 'マイクテスト', platform: '会議・チャットアプリ', device: 'デバイス', fix: 'トラブルシューティング' },
-  ko: { test: '마이크 테스트', platform: '회의 및 채팅 앱', device: '기기', fix: '문제 해결' },
-  it: { test: 'Test del microfono', platform: 'App di riunione e chat', device: 'Dispositivi', fix: 'Risoluzione dei problemi' },
+  en: { test: 'Mic tests', speaker: 'Speaker tests', platform: 'Meeting and chat apps', device: 'Devices', fix: 'Troubleshooting' },
+  es: { test: 'Tests de micrófono', speaker: 'Tests de altavoces', platform: 'Apps de reuniones y chat', device: 'Dispositivos', fix: 'Solución de problemas' },
+  fr: { test: 'Tests de micro', speaker: 'Tests de haut-parleurs', platform: 'Applis de réunion et de chat', device: 'Appareils', fix: 'Dépannage' },
+  de: { test: 'Mikrofontests', speaker: 'Lautsprechertests', platform: 'Meeting- und Chat-Apps', device: 'Geräte', fix: 'Fehlerbehebung' },
+  pt: { test: 'Testes de microfone', speaker: 'Testes de alto-falantes', platform: 'Apps de reunião e chat', device: 'Dispositivos', fix: 'Solução de problemas' },
+  ja: { test: 'マイクテスト', speaker: 'スピーカーテスト', platform: '会議・チャットアプリ', device: 'デバイス', fix: 'トラブルシューティング' },
+  ko: { test: '마이크 테스트', speaker: '스피커 테스트', platform: '회의 및 채팅 앱', device: '기기', fix: '문제 해결' },
+  it: { test: 'Test del microfono', speaker: 'Test degli altoparlanti', platform: 'App di riunione e chat', device: 'Dispositivi', fix: 'Risoluzione dei problemi' },
 };

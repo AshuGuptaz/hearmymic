@@ -7,8 +7,9 @@ import type { PageData, PageGroup } from '../types';
 import { tests } from './tests';
 import { platforms } from './platforms';
 import { fixes } from './fixes';
+import { speakers } from './speakers';
 
-export const pages: PageData[] = [...tests, ...platforms, ...fixes];
+export const pages: PageData[] = [...tests, ...speakers, ...platforms, ...fixes];
 
 const bySlug = new Map(pages.map((p) => [p.slug, p]));
 
@@ -33,6 +34,7 @@ export const byGroup = (group: PageGroup) => pages.filter((p) => p.group === gro
 
 export const groupLabels: Record<PageGroup, string> = {
   test: 'Mic tests',
+  speaker: 'Speaker tests',
   platform: 'Meeting and chat apps',
   device: 'Devices',
   fix: 'Troubleshooting',

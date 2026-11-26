@@ -61,7 +61,7 @@ export const tests: PageData[] = [
         heading: "Which test fits your situation",
         body: [
           "The test above is the same on every page, but each page is written around a different job. If you want to judge your sound, use the mic test with playback. If you want to listen as you talk, try the hear yourself mic test. Before a video call, the webcam and mic test checks your picture and your audio together.",
-          "If you’re preparing for a specific app, there are pages for [Zoom](/zoom-mic-test), [Discord](/discord-mic-test), [Microsoft Teams](/teams-mic-test) and [Google Meet](/google-meet-mic-test) that show where each app keeps its microphone settings. There are also device pages for [iPhone](/mic-test-iphone), [Android](/mic-test-android), [Mac](/mic-test-mac), [Windows 11](/mic-test-windows-11) and [Chromebook](/chromebook-mic-test). If something is already wrong, the troubleshooting guides cover a [mic that isn’t working](/fix/mic-not-working), is [too quiet](/fix/mic-too-quiet), is [blocked by permissions](/fix/mic-permission-blocked), or [echoes](/fix/mic-echo).",
+          "If you’re preparing for a specific app, there are pages for [Zoom](/zoom-mic-test), [Discord](/discord-mic-test), [Microsoft Teams](/teams-mic-test) and [Google Meet](/google-meet-mic-test) that show where each app keeps its microphone settings. There are also device pages for [iPhone](/mic-test-iphone), [Android](/mic-test-android), [Mac](/mic-test-mac), [Windows 11](/mic-test-windows-11) and [Chromebook](/chromebook-mic-test). If something is already wrong, the troubleshooting guides cover a [mic that isn’t working](/fix/mic-not-working), is [too quiet](/fix/mic-too-quiet), is [blocked by permissions](/fix/mic-permission-blocked), or [echoes](/fix/mic-echo). To check the other half of your setup, the [speaker test](/speaker-test) plays sound through your left and right speakers.",
         ],
       },
       {
@@ -331,7 +331,7 @@ export const tests: PageData[] = [
     introTitle: "Live monitoring, right in your browser",
     intro: [
       "Sometimes you don’t want a recording. You want to hear your mic as you speak, so you can move it around, adjust the volume and notice problems the moment they happen. The “Hear yourself live” switch sends your microphone straight to your headphones while the test is running.",
-      "It’s off by default for a good reason. If your mic can hear your speakers, the sound loops around and builds into a loud squeal. With headphones on, that loop can’t form.",
+      "It’s off by default for a good reason. If your mic can hear your speakers, the sound loops around and builds into a loud squeal. With headphones on, that loop can’t form. If you can’t hear anything at all, run the [speaker test](/speaker-test) first to make sure your headphones or speakers work.",
     ],
     stepsTitle: "How to hear yourself through your mic",
     steps: [

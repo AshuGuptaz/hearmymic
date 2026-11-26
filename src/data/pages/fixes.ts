@@ -373,7 +373,7 @@ export const fixes: PageData[] = [
     introTitle: "Why you might want to hear yourself",
     intro: [
       "Closed headphones block out your own voice, and most people start talking louder without noticing. Feeding a little of your microphone back into your ears fixes that. It’s also the simplest way to check how your mic sounds while you adjust it.",
-      "For a quick check, start the test above and switch on “Hear yourself live”. It works in any browser and stops when you leave the page. If you’d like monitoring all the time, in games and on calls, use one of the system options below.",
+      "For a quick check, start the test above and switch on “Hear yourself live”. It works in any browser and stops when you leave the page. If you’d like monitoring all the time, in games and on calls, use one of the system options below. Not sure both ear cups work? The [left right speaker test](/left-right-speaker-test) plays each side on its own.",
     ],
     stepsTitle: "Ways to hear your mic in your headphones",
     steps: [

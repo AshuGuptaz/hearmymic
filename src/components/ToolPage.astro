@@ -6,6 +6,7 @@
  */
 import Base from '../layouts/Base.astro';
 import MicTool from './MicTool.astro';
+import SpeakerTool from './SpeakerTool.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import Related from './Related.astro';
 import Rich from './Rich.astro';
@@ -84,6 +85,22 @@ if (isHome) {
     },
   );
 } else {
+  if (page.tool === 'speaker') {
+    schema.push({
+      '@context': 'https://schema.org',
+      '@type': 'WebApplication',
+      name: page.h1,
+      url,
+      description: page.description,
+      applicationCategory: 'UtilitiesApplication',
+      operatingSystem: 'Any',
+      browserRequirements: 'Requires JavaScript and a browser with Web Audio support.',
+      inLanguage: lang,
+      isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      isPartOf: { '@type': 'WebSite', name: site.name, url: site.url },
+    });
+  }
   schema.push({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -117,7 +134,7 @@ const h2 = 'text-[1.75rem] font-bold leading-tight sm:text-3xl';
       <p class="mx-auto mt-3 max-w-xl text-muted">{page.lede}</p>
     </header>
 
-    <MicTool variant={page.tool} locale={locale} />
+    {page.tool === 'speaker' ? <SpeakerTool /> : <MicTool variant={page.tool} locale={locale} />}
 
     <div class="mx-auto mt-14 max-w-[44rem]">
       <div class="min-w-0">
