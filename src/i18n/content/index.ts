@@ -8,6 +8,7 @@ import { de } from './de';
 import { deMore } from './de-more';
 import { pt } from './pt';
 import { ptMore } from './pt-more';
+import { ptExtra } from './pt-extra';
 import { ja } from './ja';
 import { jaMore } from './ja-more';
 import { ko } from './ko';
@@ -23,7 +24,7 @@ export const translations: Record<TranslatedLocale, Record<string, PageTranslati
   es: { ...es, ...esMore },
   fr: { ...fr, ...frMore },
   de: { ...de, ...deMore },
-  pt: { ...pt, ...ptMore },
+  pt: { ...pt, ...ptMore, ...ptExtra },
   ja: { ...ja, ...jaMore },
   ko: { ...ko, ...koMore },
   it: { ...it, ...itMore },

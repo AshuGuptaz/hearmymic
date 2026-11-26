@@ -745,4 +745,553 @@ export const fixes: PageData[] = [
       "fix/discord-mic-not-working",
     ],
   },
+
+  {
+    slug: "fix/xbox-mic-not-working",
+    group: "fix",
+    tool: "mic",
+    nav: "Xbox mic not working",
+    blurb: "Fix an Xbox headset mic nobody can hear in party chat or games.",
+    title: "Xbox Mic Not Working? 8 Fixes for Party Chat and Games",
+    description:
+      "Xbox mic not working? Test your headset here, then check mute, the controller connection, privacy settings, chat mixer and controller updates on Xbox One and Series X|S.",
+    h1: "Xbox mic not working? Here’s how to fix it",
+    lede: "Test your headset on a computer or phone below first. If the mic works here, the problem is a setting on your Xbox.",
+    introTitle: "Headset or console?",
+    intro: [
+      "When nobody can hear you on Xbox, the headset is usually fine. The common causes are a mute switch, a plug that isn’t fully in, privacy settings that block voice, or controller software that needs an update. The test above tells you which side the problem is on. Plug the headset into a computer or phone and press “Test my mic”. If the meter moves when you speak, the mic works.",
+      "The steps below apply to Xbox One, Xbox Series X and Xbox Series S. Menu names shift a little between system updates, so if a label looks different, look for the closest match in the same menu. For a basic check of your mic on the console, see the [Xbox mic test](/xbox-mic-test).",
+    ],
+    stepsTitle: "Fix an Xbox mic that isn’t working",
+    steps: [
+      {
+        title: "Test the headset off the console",
+        body: "Plug the headset into a computer or phone and press “Test my mic” above. If the meter stays flat there too, the headset, its cable or its mic is the problem. Some wireless Xbox headsets only connect to the console, so skip this step for those.",
+      },
+      {
+        title: "Check every mute control",
+        body: "Look for a mute switch or button on the headset, on its in-line remote and on any Xbox headset adapter. On many headsets a light shows when the mic is muted. Also open the guide with the Xbox button, go to Party & chats, and check that you haven’t muted yourself there.",
+      },
+      {
+        title: "Push the plug in fully",
+        body: "A 3.5 mm plug must go all the way into the controller’s jack. A plug that’s only partly in often gives you game sound with no microphone. Unplug it, push it back in firmly, and try another headset if you have one.",
+      },
+      {
+        title: "Check privacy and voice settings",
+        body: "Open Settings, then Account, then Privacy & online safety, and check that you can communicate with voice and text. On a child account, a parent may need to allow voice chat in the Xbox Family Settings app.",
+      },
+      {
+        title: "Check the audio output and chat mixer",
+        body: "Open Settings, then General, then Volume & audio output. Make sure party chat output is set to the headset, and check that the headset volume and the chat mixer aren’t set so low that you can’t hear others. Turn up Mic monitoring to hear yourself in the headset.",
+      },
+      {
+        title: "Update the controller",
+        body: "Outdated controller software can stop a headset mic working. Open Settings, then Devices & connections, then Accessories, select your controller and check for an update. Keep the controller connected while it updates.",
+      },
+      {
+        title: "Check the game’s voice settings",
+        body: "Many games have their own voice chat settings, with options such as open mic, push to talk, or voice chat turned off entirely. If you can talk in a party but not in one game, look in that game’s audio settings.",
+      },
+      {
+        title: "Power cycle the console",
+        body: "Hold the power button on the front of the console for about 10 seconds until it turns off, then turn it on again. This fully restarts the console and clears audio glitches that a normal restart may not.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Why can’t anyone hear me on Xbox?",
+        a: "Check the headset’s mute switch, then make sure you haven’t muted yourself in Party & chats. Push the plug fully into the controller, check that voice is allowed under Privacy & online safety, and update the controller under Devices & connections.",
+      },
+      {
+        q: "Why does my Xbox headset work for sound but not the mic?",
+        a: "Usually the plug isn’t fully in, the headset’s mic is muted, or voice chat is blocked in privacy settings. Test the headset on a computer on this page. If the mic works there, the problem is on the console.",
+      },
+      {
+        q: "How do I check if my Xbox mic is muted?",
+        a: "Look at the headset’s mute switch or light first. Then open the guide with the Xbox button, go to Party & chats and look at the microphone icon next to your gamertag. A crossed-out mic means you’re muted.",
+      },
+      {
+        q: "My Xbox mic stopped working after an update. What should I do?",
+        a: "Update the controller under Settings, Devices & connections, Accessories, then power cycle the console by holding the power button for about 10 seconds. Reconnect the headset afterwards.",
+      },
+      {
+        q: "How do I test my mic on Xbox?",
+        a: "Start a party chat by yourself and watch the indicator next to your gamertag when you speak, or turn up Mic monitoring to hear yourself. The Xbox mic test page covers both.",
+      },
+    ],
+    related: [
+      "xbox-mic-test",
+      "fix/ps5-mic-not-working",
+      "fix/hyperx-mic-not-working",
+      "fix/razer-mic-not-working",
+      "fix/mic-not-working",
+      "fix/hear-my-mic-in-headphones",
+    ],
+  },
+
+  {
+    slug: "fix/ps5-mic-not-working",
+    group: "fix",
+    tool: "mic",
+    nav: "PS5 mic not working",
+    blurb: "Fix a PS5 headset or controller mic nobody can hear.",
+    title: "PS5 Mic Not Working? 8 Fixes for Headsets and the DualSense",
+    description:
+      "PS5 mic not working? Test your headset here, then check the DualSense mute button, input device, mic level, privacy settings and controller updates.",
+    h1: "PS5 mic not working? Here’s how to fix it",
+    lede: "Test your headset on a computer or phone below first. If the mic works here, the problem is a setting on your PS5.",
+    introTitle: "Headset, controller or settings?",
+    intro: [
+      "When nobody can hear you on PS5, the usual causes are the DualSense mute button, the wrong input device, a mic level that’s too low, or a game’s own voice settings. The test above tells you whether the headset itself works. Plug it into a computer or phone and press “Test my mic”. If the meter moves when you speak, the mic is fine and the problem is on the console.",
+      "Menu names change a little between system updates, so if a label looks different, look for the closest match in the same menu. For a basic check of your mic on the console, see the [PS5 mic test](/ps5-mic-test).",
+    ],
+    stepsTitle: "Fix a PS5 mic that isn’t working",
+    steps: [
+      {
+        title: "Test the headset off the console",
+        body: "Plug the headset into a computer or phone and press “Test my mic” above. If the meter stays flat there too, the headset or its cable is the problem. Some wireless headsets only connect to the console, so skip this step for those.",
+      },
+      {
+        title: "Check the DualSense mute button",
+        body: "The button under the touchpad on the DualSense lights up orange when your mic is muted. Press it once to unmute. Also check any mute switch on the headset itself.",
+      },
+      {
+        title: "Choose the right input device",
+        body: "Open Settings, then Sound, then Microphone, and check the input device. If a headset is connected, make sure it’s selected, not the controller’s built-in mic. If you don’t use a headset, choose the controller’s mic.",
+      },
+      {
+        title: "Raise the microphone level",
+        body: "In the same Microphone menu, adjust the microphone level and speak. Watch the meter. If it barely moves, raise the level. A level that’s too low makes you sound silent to others.",
+      },
+      {
+        title: "Check the mic status when you log in",
+        body: "In Settings, Sound, Microphone, check the setting for microphone status when you log in. If it’s set to muted, your mic starts muted every time you turn on the console.",
+      },
+      {
+        title: "Check privacy and parental controls",
+        body: "Open Settings, then Users and Accounts, then Privacy, and check who can communicate with you. On a child account, a parent may need to allow voice chat in the family settings.",
+      },
+      {
+        title: "Update the controller",
+        body: "Outdated controller software can cause mic problems. Open Settings, then Accessories, then Controllers, and update the wireless controller’s device software. Connect the controller with a USB cable while it updates.",
+      },
+      {
+        title: "Check the party and game settings",
+        body: "In a party, check that you haven’t muted yourself. In games, look for voice chat options such as open mic or push to talk, or a voice chat setting that’s turned off. If party chat works but one game doesn’t, the game’s settings are the cause.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Why can’t anyone hear me on PS5?",
+        a: "Check the DualSense mute button first, which glows orange when muted. Then check the input device and microphone level under Settings, Sound, Microphone, and make sure you haven’t muted yourself in the party.",
+      },
+      {
+        q: "Why does my headset work for sound but not the mic on PS5?",
+        a: "Usually the plug isn’t fully in, the input device is set to the controller’s mic, or the headset’s mic is muted. Push the plug in fully, choose the headset under Settings, Sound, Microphone, and check the headset’s mute switch.",
+      },
+      {
+        q: "Why does my PS5 mic start muted every time?",
+        a: "The console has a setting for microphone status when you log in. Open Settings, Sound, Microphone and set it to unmuted.",
+      },
+      {
+        q: "How do I test my mic on PS5?",
+        a: "Open Settings, then Sound, then Microphone, and adjust the microphone level while you speak. A meter shows whether the console hears you. The PS5 mic test page covers this step by step.",
+      },
+      {
+        q: "Does a PS5 controller update fix mic problems?",
+        a: "Sometimes. Outdated controller software can affect headset audio. Update it under Settings, Accessories, Controllers, with the controller connected by USB.",
+      },
+    ],
+    related: [
+      "ps5-mic-test",
+      "ps4-mic-test",
+      "fix/xbox-mic-not-working",
+      "fix/steelseries-mic-not-working",
+      "fix/mic-not-working",
+      "fix/mic-too-quiet",
+    ],
+  },
+
+  {
+    slug: "fix/razer-mic-not-working",
+    group: "fix",
+    tool: "mic",
+    nav: "Razer mic not working",
+    blurb: "Fix a Razer headset mic on Kraken, BlackShark, Barracuda and more.",
+    title: "Razer Mic Not Working? 8 Fixes for Kraken, BlackShark and More",
+    description:
+      "Razer mic not working? Test it here, then check the mute button, the mic boom, default input, Windows privacy and Razer Synapse. Kraken, BlackShark and Barracuda.",
+    h1: "Razer mic not working? Here’s how to fix it",
+    lede: "Plug your Razer headset into your computer and test it below. The result tells you whether the mic is faulty or a setting is in the way.",
+    introTitle: "Is it the headset or the settings?",
+    intro: [
+      "Most Razer headset mics that seem broken are muted, not fully connected, or not selected as the input. Press “Test my mic” above, speak, and check that the panel names your Razer headset. If the meter moves, the mic works and the problem is a setting in Windows, Razer Synapse or your app. If it stays flat, work through the checks below.",
+      "These steps apply to the Kraken, BlackShark, Barracuda and most other Razer headsets. Mic designs differ by model: some are retractable, some detach and some are built in. Check your headset’s manual if something below doesn’t match.",
+    ],
+    stepsTitle: "Fix a Razer headset mic that isn’t working",
+    steps: [
+      {
+        title: "Test the headset on this page",
+        body: "Connect the headset, press “Test my mic” above and speak. If your Razer headset isn’t listed as the microphone, choose it from the Microphone menu. If it isn’t in the list at all, the computer doesn’t see it as a mic yet.",
+      },
+      {
+        title: "Check the mute button and the mic boom",
+        body: "Look for a mic mute button or dial on the ear cup or the in-line control. On models with a retractable mic, such as many Kraken headsets, pull the mic out fully. On models with a detachable mic, such as the BlackShark V2, push the mic firmly into its jack.",
+      },
+      {
+        title: "Use the right connection",
+        body: "A 3.5 mm headset with one plug needs a combined headset jack. If your PC has separate mic and headphone jacks, use a splitter or the USB sound card that comes with some Razer headsets. For USB and wireless models, try another USB port directly on the computer and check the dongle is connected.",
+      },
+      {
+        title: "Select the headset as the default input",
+        body: "On Windows 11, open Settings, System, Sound, and under Input choose your Razer headset. On older versions, open the Sound control panel, go to the Recording tab and set the headset as the default device. On a Mac, choose it in System Settings, Sound, Input.",
+      },
+      {
+        title: "Check Windows microphone privacy",
+        body: "Open Settings, Privacy & security, Microphone, and turn on Microphone access and “Let desktop apps access your microphone”. Updates sometimes turn these off.",
+      },
+      {
+        title: "Check the mic settings in Razer Synapse",
+        body: "If your headset uses Razer Synapse, open it and check the mic volume, mic mute and any voice enhancement or noise reduction settings. A mic volume of zero or a mute in Synapse silences the mic everywhere. Turning effects off for a moment helps tell whether they’re the cause.",
+      },
+      {
+        title: "Set the volume and mic boost",
+        body: "In Windows Sound settings, open your Razer microphone’s properties and check the input volume. If the mic sounds noisy, lower any mic boost. If it sounds quiet, raise the volume a little.",
+      },
+      {
+        title: "Update drivers, Synapse and firmware",
+        body: "Update Razer Synapse and check for firmware updates for your headset. If the mic stopped after a Windows update, update your audio driver from Device Manager or your computer maker’s website, then restart.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Why is my Razer Kraken mic not working?",
+        a: "On most Kraken models the mic is retractable, so make sure it’s pulled out fully, and check the mute button on the ear cup. Then choose the Kraken as the input in Windows and test it on this page.",
+      },
+      {
+        q: "Why is my Razer BlackShark V2 mic not working?",
+        a: "Push the detachable mic firmly into its jack, and if you use the USB sound card, check that the headset is selected as the input in Windows and that Synapse hasn’t muted or turned down the mic.",
+      },
+      {
+        q: "Does Razer Synapse affect my mic?",
+        a: "Yes, for headsets that use it. Synapse can mute the mic, change its volume and add voice effects. Check those settings if the mic works on another computer but not on yours.",
+      },
+      {
+        q: "My Razer mic is very quiet. What can I do?",
+        a: "Move the mic closer to your mouth, raise the input volume in Windows and in Synapse, and check that you’re using the headset’s mic rather than a laptop mic. The mic too quiet guide has more fixes.",
+      },
+    ],
+    related: [
+      "fix/hyperx-mic-not-working",
+      "fix/steelseries-mic-not-working",
+      "fix/logitech-mic-not-working",
+      "fix/corsair-mic-not-working",
+      "fix/mic-too-quiet",
+      "mic-test-windows-11",
+    ],
+  },
+
+  {
+    slug: "fix/steelseries-mic-not-working",
+    group: "fix",
+    tool: "mic",
+    nav: "SteelSeries mic not working",
+    blurb: "Fix a SteelSeries Arctis mic, including Sonar and Game/Chat device mix-ups.",
+    title: "SteelSeries Mic Not Working? Arctis and Arctis Nova Fixes",
+    description:
+      "SteelSeries Arctis mic not working? Test it here, then check the retractable mic, mute button, Sonar devices, Windows input and SteelSeries GG settings.",
+    h1: "SteelSeries mic not working? Here’s how to fix it",
+    lede: "Plug in your Arctis headset and test it below. The panel shows which microphone your computer is actually using.",
+    introTitle: "Why SteelSeries mics seem to stop working",
+    intro: [
+      "SteelSeries Arctis headsets have a few causes that other headsets don’t: a retractable mic that has to be pulled out, a mute button with a light on the mic, and SteelSeries Sonar, which adds its own virtual microphone. If Sonar is on and your app uses the wrong device, the mic can look dead even though it works.",
+      "Press “Test my mic” above and look at the microphone name in the panel. If the meter moves, the headset works and the problem is a setting. These steps apply to the Arctis, Arctis Nova and most other SteelSeries headsets, but details vary by model.",
+    ],
+    stepsTitle: "Fix a SteelSeries mic that isn’t working",
+    steps: [
+      {
+        title: "Pull out the mic and check mute",
+        body: "On Arctis models with a retractable mic, pull it out fully. Press the mic mute button on the ear cup and watch the mic: on many Arctis models, a light on the mic shows when it’s muted. Make sure it’s unmuted.",
+      },
+      {
+        title: "Test it on this page",
+        body: "Press “Test my mic”, choose your SteelSeries headset or the Sonar microphone from the Microphone menu, and speak. Try each SteelSeries entry in the list to see which one moves the meter.",
+      },
+      {
+        title: "Pick the right device when Sonar is on",
+        body: "With SteelSeries Sonar turned on, your apps should use the Sonar microphone device, not the headset directly, and Sonar itself should be set to use your headset as its mic. Check both in SteelSeries GG. If you don’t use Sonar, turn it off and choose the headset in Windows and your app.",
+      },
+      {
+        title: "Use the Chat device on older Arctis models",
+        body: "Some older Arctis headsets show up as two devices, such as Game and Chat. The microphone belongs to the Chat device. Set it as the input in Windows and in Discord, Zoom or your game.",
+      },
+      {
+        title: "Check the connection",
+        body: "For wireless models, check the base station or dongle is connected and the headset is paired. For wired models, push the cable in fully and try another USB port directly on the computer, or the 3.5 mm cable if your model has one.",
+      },
+      {
+        title: "Check Windows input and privacy",
+        body: "Open Settings, System, Sound, and choose the right input with a volume that isn’t zero. Then open Privacy & security, Microphone, and turn on Microphone access and access for desktop apps.",
+      },
+      {
+        title: "Update SteelSeries GG and firmware",
+        body: "Update SteelSeries GG and install any firmware update it offers for your headset. Restart the computer afterwards so Windows picks up the devices again.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Why is my SteelSeries Arctis mic not working?",
+        a: "Pull out the retractable mic fully and check the mute button, since many Arctis mics show a light when muted. Then make sure Windows and your app use the right device, which is the Sonar microphone if Sonar is on, or the Chat device on some older models.",
+      },
+      {
+        q: "What is SteelSeries Sonar and does it affect my mic?",
+        a: "Sonar is the audio software in SteelSeries GG. It adds virtual devices, including a microphone, and processes your voice. When it’s on, apps should use the Sonar microphone, and Sonar should be set to use your headset. A mismatch makes the mic look silent.",
+      },
+      {
+        q: "How do I know if my Arctis mic is muted?",
+        a: "On many Arctis models, a light on the end of the mic turns on when it’s muted. Press the mute button on the ear cup to toggle it, and test on this page to confirm.",
+      },
+      {
+        q: "My Arctis mic works on PS5 but not on PC. Why?",
+        a: "On PC, the input device and Sonar settings decide which mic is used. Check Windows Sound settings, your app’s input and SteelSeries GG. Choosing the Chat or Sonar microphone device usually fixes it.",
+      },
+    ],
+    related: [
+      "fix/razer-mic-not-working",
+      "fix/hyperx-mic-not-working",
+      "fix/corsair-mic-not-working",
+      "fix/ps5-mic-not-working",
+      "fix/discord-mic-not-working",
+      "mic-test-windows-11",
+    ],
+  },
+
+  {
+    slug: "fix/logitech-mic-not-working",
+    group: "fix",
+    tool: "mic",
+    nav: "Logitech mic not working",
+    blurb: "Fix a Logitech G headset mic, including G HUB and Blue VO!CE settings.",
+    title: "Logitech Mic Not Working? Fixes for G Pro, G733, G435 and More",
+    description:
+      "Logitech headset mic not working? Test it here, then check the mute button, detachable mic, default input, Windows privacy and Logitech G HUB settings.",
+    h1: "Logitech mic not working? Here’s how to fix it",
+    lede: "Connect your Logitech headset and test it below. The result tells you whether the mic is faulty or a setting is in the way.",
+    introTitle: "Is it the headset or the settings?",
+    intro: [
+      "Most Logitech headset mics that stop working are muted, not fully plugged in, or not chosen as the input device. Logitech G HUB can also change the mic’s volume and effects. Press “Test my mic” above and check that the panel names your Logitech headset. If the meter moves, the mic works and the problem is a setting.",
+      "These steps apply to Logitech G headsets such as the G Pro X, G733, G535 and G435, and to most other Logitech headsets. Some models, such as the G435, use built-in microphones instead of a boom mic, so details vary by model.",
+    ],
+    stepsTitle: "Fix a Logitech headset mic that isn’t working",
+    steps: [
+      {
+        title: "Test the headset on this page",
+        body: "Connect the headset, press “Test my mic” and speak. Choose the Logitech headset in the Microphone menu if a different mic is selected. If it isn’t listed, the computer doesn’t see it as a microphone yet.",
+      },
+      {
+        title: "Check the mute button and mic",
+        body: "Press the mic mute button on the ear cup and listen for a tone or check for a light, depending on the model. On models with a detachable mic, such as the G Pro X and G733, push the mic firmly into its jack. Some models mute when you flip the boom up.",
+      },
+      {
+        title: "Check the connection",
+        body: "For LIGHTSPEED wireless models, plug the receiver directly into the computer, not a hub, and check the headset is charged and on. For Bluetooth, connect as a headset, not just headphones. For USB, try another port.",
+      },
+      {
+        title: "Select the headset as the default input",
+        body: "On Windows 11, open Settings, System, Sound, and choose the Logitech headset under Input. On a Mac, use System Settings, Sound, Input. In Discord, Zoom or your game, choose it in the app’s audio settings too.",
+      },
+      {
+        title: "Check Windows microphone privacy",
+        body: "Open Settings, Privacy & security, Microphone, and turn on Microphone access and “Let desktop apps access your microphone”.",
+      },
+      {
+        title: "Check the mic in Logitech G HUB",
+        body: "Open G HUB, select your headset and look at the microphone settings. Make sure the mic isn’t muted and the volume isn’t at zero. If you use Blue VO!CE or other mic effects, turn them off briefly to see whether they’re the cause.",
+      },
+      {
+        title: "Update G HUB and firmware",
+        body: "Update G HUB and install any firmware it offers for the headset and receiver. Then unplug the headset or receiver, plug it back in and restart your app.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Why is my Logitech G Pro X mic not working?",
+        a: "Push the detachable mic fully into its jack, check the mute control, and choose the headset as the input in Windows. If you use the USB adapter, check the mic settings and Blue VO!CE in G HUB too.",
+      },
+      {
+        q: "Why is my Logitech G733 mic not working?",
+        a: "Push the detachable mic in firmly, press the mic mute button to make sure it’s unmuted, and plug the LIGHTSPEED receiver directly into the computer. Then check G HUB’s mic volume and the Windows input device.",
+      },
+      {
+        q: "Does Logitech G HUB affect my mic?",
+        a: "Yes. G HUB can mute the mic, change its volume and apply Blue VO!CE effects. Check those settings if the mic works on another computer but not on yours.",
+      },
+      {
+        q: "Where is the mic on the Logitech G435?",
+        a: "The G435 has no boom mic. It uses built-in microphones in the headset, so speak normally and check that the headset is selected as the input. Built-in mics pick up more room noise than a boom mic.",
+      },
+    ],
+    related: [
+      "fix/razer-mic-not-working",
+      "fix/corsair-mic-not-working",
+      "fix/hyperx-mic-not-working",
+      "fix/blue-yeti-not-working",
+      "fix/mic-too-quiet",
+      "mic-test-windows-11",
+    ],
+  },
+
+  {
+    slug: "fix/corsair-mic-not-working",
+    group: "fix",
+    tool: "mic",
+    nav: "Corsair mic not working",
+    blurb: "Fix a Corsair headset mic on HS80, Virtuoso, Void and more.",
+    title: "Corsair Mic Not Working? Fixes for HS80, Virtuoso and More",
+    description:
+      "Corsair headset mic not working? Test it here, then check flip-to-mute, the detachable mic, default input, Windows privacy and Corsair iCUE settings.",
+    h1: "Corsair mic not working? Here’s how to fix it",
+    lede: "Connect your Corsair headset and test it below. The result tells you whether the mic is faulty or a setting is in the way.",
+    introTitle: "Is it the headset or the settings?",
+    intro: [
+      "Corsair headset mics that seem broken are usually muted, not fully connected, or not chosen as the input. Several Corsair models mute the mic when you flip the boom up, which is easy to forget. Press “Test my mic” above and check that the panel names your Corsair headset. If the meter moves, the mic works and the problem is a setting.",
+      "These steps apply to the HS series, Virtuoso, Void and most other Corsair headsets, but mic designs and buttons vary by model. Check your headset’s manual if something below doesn’t match.",
+    ],
+    stepsTitle: "Fix a Corsair headset mic that isn’t working",
+    steps: [
+      {
+        title: "Lower the boom and check mute",
+        body: "On models with flip-to-mute, such as many HS headsets, the mic is muted while the boom is up, so lower it toward your mouth. Check any mic mute button on the ear cup as well. On models with a detachable mic, such as the Virtuoso, push the mic firmly into its jack.",
+      },
+      {
+        title: "Test the headset on this page",
+        body: "Press “Test my mic” and speak. If a different mic is selected, choose your Corsair headset from the Microphone menu. If the headset isn’t listed, the computer doesn’t see it as a microphone yet.",
+      },
+      {
+        title: "Check the connection",
+        body: "For wireless models, plug the USB receiver directly into the computer and check the headset is paired and charged. For 3.5 mm models, use a combined headset jack or a splitter. For USB models, try another port.",
+      },
+      {
+        title: "Select the headset as the default input",
+        body: "On Windows 11, open Settings, System, Sound, and choose the Corsair headset under Input. On a Mac, use System Settings, Sound, Input. Choose it in your app’s audio settings too.",
+      },
+      {
+        title: "Check Windows microphone privacy",
+        body: "Open Settings, Privacy & security, Microphone, and turn on Microphone access and “Let desktop apps access your microphone”.",
+      },
+      {
+        title: "Check the mic in Corsair iCUE",
+        body: "Open iCUE, select the headset and check the microphone level, mute and any mic effects. Turn effects off for a moment to see if they’re the cause. Sidetone settings in iCUE control how much of your voice you hear, not what others hear.",
+      },
+      {
+        title: "Update iCUE and firmware",
+        body: "Update iCUE and install any firmware update for the headset and receiver. Restart the computer afterwards, and reconnect the headset.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Why is my Corsair HS80 mic not working?",
+        a: "The HS80 uses flip-to-mute, so the mic is muted while the boom is raised. Lower it fully, then check that the HS80 is selected as the input in Windows and that iCUE hasn’t muted or turned down the mic.",
+      },
+      {
+        q: "Why is my Corsair Virtuoso mic not working?",
+        a: "Push the detachable mic firmly into its jack, check the mute button, and choose the Virtuoso as the input device. For wireless use, plug the receiver directly into the computer.",
+      },
+      {
+        q: "Does Corsair iCUE affect my mic?",
+        a: "Yes. iCUE can change the mic level, mute it and apply effects. If the mic works on another computer but not on yours, check iCUE’s microphone settings.",
+      },
+      {
+        q: "How can I hear myself in my Corsair headset?",
+        a: "Turn up sidetone in iCUE, which feeds a little of your voice back into the headset. You can also use the hear yourself live switch on this page for a quick check.",
+      },
+    ],
+    related: [
+      "fix/logitech-mic-not-working",
+      "fix/razer-mic-not-working",
+      "fix/steelseries-mic-not-working",
+      "fix/hear-my-mic-in-headphones",
+      "fix/mic-not-working",
+      "mic-test-windows-11",
+    ],
+  },
+
+  {
+    slug: "fix/blue-yeti-not-working",
+    group: "fix",
+    tool: "mic",
+    nav: "Blue Yeti not working",
+    blurb: "Fix a Blue Yeti that’s silent, muted, quiet or picking up the wrong side.",
+    title: "Blue Yeti Not Working? Fixes for No Sound, Muting and Low Volume",
+    description:
+      "Blue Yeti not working? Test it here, then check the mute button, gain knob, pickup pattern, the side you speak into, USB connection and Windows input settings.",
+    h1: "Blue Yeti not working? Here’s how to fix it",
+    lede: "Plug in your Yeti and test it below. The meter shows straight away whether it’s picking up your voice.",
+    introTitle: "The Yeti’s most common problems",
+    intro: [
+      "The Blue Yeti is a USB microphone with its own controls, and most problems come from those controls rather than a fault. The mute button, the gain knob and the pickup pattern can all make the Yeti sound silent or quiet. Many people also speak into the top of the mic, but the Yeti picks up best from the front, the side with the logo and the mute button.",
+      "Press “Test my mic” above, choose the Yeti from the Microphone menu if needed, and speak into the front. If the meter moves, the mic works, and the steps below help you get the sound right.",
+    ],
+    stepsTitle: "Fix a Blue Yeti that isn’t working",
+    steps: [
+      {
+        title: "Check the mute button",
+        body: "The button on the front of the Yeti shows a steady red light when the mic is live and a flashing red light when it’s muted. Press it once to unmute.",
+      },
+      {
+        title: "Speak into the front, not the top",
+        body: "The Yeti is a side-address microphone. Point the front, with the logo and mute button, toward your mouth, and speak from about a hand’s width away. Speaking into the top makes you sound distant and quiet.",
+      },
+      {
+        title: "Set the pickup pattern to cardioid",
+        body: "The pattern knob on the back chooses how the Yeti picks up sound. For one person speaking, use cardioid, shown by the heart-shaped symbol. Other patterns pick up more of the room or the back of the mic, which can make you sound faint.",
+      },
+      {
+        title: "Turn up the gain",
+        body: "The gain knob on the back sets the mic’s sensitivity. If the meter barely moves, turn it up. If it hits the top and sounds distorted, turn it down. Start around the middle.",
+      },
+      {
+        title: "Check the USB connection",
+        body: "Plug the Yeti directly into the computer, not into a hub or a front panel port, and try another port and cable if the light doesn’t turn on. If the light is off, the Yeti isn’t getting power.",
+      },
+      {
+        title: "Select the Yeti as the input",
+        body: "On Windows 11, open Settings, System, Sound, and choose the Yeti under Input with the volume up. On a Mac, use System Settings, Sound, Input. Then choose the Yeti in your app’s audio settings, since apps don’t always follow the default.",
+      },
+      {
+        title: "Check privacy and the software",
+        body: "On Windows, open Settings, Privacy & security, Microphone, and allow microphone access for apps. If you use Logitech G HUB with your Yeti, check that the mic isn’t muted there and turn off Blue VO!CE effects briefly to see if they’re the cause.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Why is my Blue Yeti not picking up my voice?",
+        a: "Check that the mute light is steady, not flashing. Then speak into the front of the mic, set the pattern to cardioid and turn up the gain. Finally, make sure the Yeti is selected as the input on your computer and in your app.",
+      },
+      {
+        q: "Why is my Blue Yeti so quiet?",
+        a: "Usually you’re speaking into the top, the gain is low, or the pattern isn’t cardioid. Turn the front of the mic toward your mouth, move a little closer and raise the gain knob on the back.",
+      },
+      {
+        q: "What does the flashing red light on my Yeti mean?",
+        a: "A flashing red light means the Yeti is muted. Press the button on the front once and the light turns steady when the mic is live.",
+      },
+      {
+        q: "Why can I hear myself through my Yeti’s headphone jack?",
+        a: "The Yeti’s headphone jack plays your mic back to you with no delay, so you can monitor your voice. The volume knob on the front controls the headphone volume.",
+      },
+      {
+        q: "My Yeti isn’t detected by my computer. What should I do?",
+        a: "Plug it directly into the computer with a different USB cable and port. If the front light doesn’t turn on, the Yeti isn’t getting power. Try it on another computer to rule out the cable or the mic itself.",
+      },
+    ],
+    related: [
+      "fix/mic-too-quiet",
+      "fix/logitech-mic-not-working",
+      "mic-test-with-playback",
+      "fix/mic-echo",
+      "mic-test-windows-11",
+      "how-to-test-mic-on-pc",
+    ],
+  },
 ];

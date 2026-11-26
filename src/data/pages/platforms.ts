@@ -769,4 +769,214 @@ export const platforms: PageData[] = [
       "",
     ],
   },
+
+  {
+    slug: "ps4-mic-test",
+    group: "device",
+    tool: "mic",
+    nav: "PS4 mic test",
+    blurb: "Test your PS4 headset mic and fix party chat problems.",
+    title: "PS4 Mic Test: How to Test Your Mic on PlayStation 4",
+    description:
+      "How to test your mic on PS4. Check your headset on a computer first, then use the PS4’s microphone level check, input device and mute settings.",
+    h1: "PS4 mic test",
+    lede: "Check that your PS4 headset mic works, on the console and off it. Start with the quick test below, then follow the console steps.",
+    introTitle: "Two places to test a PS4 mic",
+    intro: [
+      "A PS4 mic can fail in two places: the headset itself, or the console’s settings. The test above covers the first. Plug the same headset into a computer or phone and press “Test my mic”. If the meter moves, the microphone works, and the problem is on the console.",
+      "The PS4 has its own microphone level check in Settings, and the quick menu has a mute option that’s easy to switch on by accident. Both are covered below. Menu names change a little between system updates, so if a label looks different, look for the closest match in the same menu.",
+    ],
+    stepsTitle: "How to test your mic on PS4",
+    steps: [
+      {
+        title: "Test the headset on a computer first",
+        body: "A wired headset with a 3.5 mm plug works in most laptops’ headset jack, and USB headsets work in any USB port. Press “Test my mic” above and speak. If the meter moves, the headset’s mic works. Some wireless headsets only pair with the console, so skip this step for those.",
+      },
+      {
+        title: "Plug the headset into the controller",
+        body: "Push the 3.5 mm plug all the way into the jack at the bottom of the DualShock 4. A plug that’s only partly in gives you game sound but no microphone. Check any mute switch on the headset or its in-line remote as well.",
+      },
+      {
+        title: "Check that the mic isn’t muted on the console",
+        body: "Hold the PS button to open the quick menu, select Sound/Devices, and make sure Mute Microphone is off. When the mic is muted this way, nobody in a party can hear you even though the headset works.",
+      },
+      {
+        title: "Run the microphone level check",
+        body: "Open Settings, then Devices, then Audio Devices, and choose Adjust Microphone Level. Speak normally and watch the meter. If it barely moves, raise the level, and if it hits the top constantly, lower it a little.",
+      },
+      {
+        title: "Set the input and output devices",
+        body: "In the same Audio Devices menu, set Input Device to your headset, and set Output to Headphones to All Audio or Chat Audio, depending on what you want in the headset. If the input is set to something else, such as a camera mic, the console won’t use your headset.",
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I test my mic on PS4?",
+        a: "Open Settings, then Devices, then Audio Devices, and choose Adjust Microphone Level. Speak and watch the meter. If it moves, the console hears your mic. You can also start a party with a friend and ask whether they can hear you.",
+      },
+      {
+        q: "Why can’t anyone hear me on PS4?",
+        a: "Hold the PS button and check that Mute Microphone is off under Sound/Devices. Then check the headset’s own mute switch, push the plug fully into the controller, and make sure the input device in Settings, Devices, Audio Devices is your headset.",
+      },
+      {
+        q: "Can I use this website to test my PS4’s microphone?",
+        a: "Not the console itself. The test above runs on a computer or phone. It can check a headset that plugs into either one, which tells you whether the headset works. The console’s own settings need the steps on this page.",
+      },
+      {
+        q: "Does the PS4 controller have a microphone?",
+        a: "No. The DualShock 4 has a headset jack and a small speaker, but no built-in microphone. You need a headset, or the PlayStation Camera, which has its own mic.",
+      },
+    ],
+    related: [
+      "ps5-mic-test",
+      "fix/ps5-mic-not-working",
+      "xbox-mic-test",
+      "discord-mic-test",
+      "fix/mic-not-working",
+      "",
+    ],
+  },
+
+  {
+    slug: "nintendo-switch-mic-test",
+    group: "device",
+    tool: "mic",
+    nav: "Nintendo Switch mic test",
+    blurb: "Test a headset mic for Nintendo Switch and Switch 2 voice chat.",
+    title: "Nintendo Switch Mic Test: Test Your Headset Mic for Voice Chat",
+    description:
+      "How to test a headset mic for Nintendo Switch and Switch 2. Check the headset here, then learn where voice chat works on the console and how to fix it.",
+    h1: "Nintendo Switch mic test",
+    lede: "Check your headset mic on a computer or phone first, then set it up for voice chat on your Switch.",
+    introTitle: "How voice chat works on Switch",
+    intro: [
+      "The original Nintendo Switch has no microphone settings and no mic test in its menus. A headset mic only works in games that support voice chat through the console, such as Fortnite, Overwatch 2 and Apex Legends. Nintendo’s own games, such as Splatoon, use the Nintendo Switch Online app on your phone for voice chat instead.",
+      "That makes the headset itself the first thing to check. Plug it into a computer or phone and press “Test my mic” above. If the meter moves, the mic works, and any problem is in the game, the connection or the console. Nintendo Switch 2 adds a built-in microphone and GameChat, which is covered below.",
+    ],
+    stepsTitle: "How to test and set up a mic on Switch",
+    steps: [
+      {
+        title: "Test the headset on this page",
+        body: "Connect the headset to a computer or phone and press “Test my mic”. Speak, and check that the panel names your headset and the meter moves. Record 5 seconds and play it back to hear how you sound.",
+      },
+      {
+        title: "Plug it into the console, not the Joy-Con",
+        body: "A 3.5 mm headset plugs into the headphone jack on the top of the Switch, which also supports a mic. The Joy-Con controllers have no audio jack. In TV mode the console sits in the dock, so a wired headset needs a long cable, or use a USB headset plugged into the dock, which many games support.",
+      },
+      {
+        title: "Use a game that supports voice chat",
+        body: "Join a match or a party in a game with in-game voice chat, and check that game’s audio or voice settings. Look for options such as Voice Chat, Push to Talk or Open Mic, and make sure voice chat is turned on and not set to push to talk unless you mean it to be.",
+      },
+      {
+        title: "Check parental controls",
+        body: "If the Switch has parental controls, communicating with others may be restricted. Open the Nintendo Switch Parental Controls app or the console’s parental control settings and check the communication options. Some games also need voice chat allowed on the game’s own account.",
+      },
+      {
+        title: "Use the phone app for Nintendo’s games",
+        body: "For voice chat in games such as Splatoon, Mario Kart 8 Deluxe or Animal Crossing on the original Switch, install the Nintendo Switch Online app on your phone and join voice chat there. Then test your phone’s mic or headset on this page.",
+      },
+    ],
+    guide: [
+      {
+        heading: "Nintendo Switch 2 microphone and GameChat",
+        body: [
+          "Nintendo Switch 2 has a built-in microphone and GameChat, which you open with the C button on the right Joy-Con 2. GameChat lets you voice chat with friends from the console, and the built-in mic is designed to filter out game sound and background noise.",
+          "If friends can’t hear you in GameChat, check that you’re not muted in GameChat itself, that the right microphone is in use if a headset is plugged in, and that parental controls allow GameChat. Menu names may change with system updates, so check Nintendo’s support pages if a setting looks different.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does the Nintendo Switch have a mic test?",
+        a: "The original Switch has no mic test in its settings. Test the headset on a computer or phone with the test on this page, then check it in a game that supports voice chat. Switch 2 has a built-in mic and GameChat, opened with the C button.",
+      },
+      {
+        q: "Why is my headset mic not working on Switch?",
+        a: "Make sure the headset is plugged into the jack on the console, not expecting the Joy-Con to carry audio, and that the game you’re playing supports in-game voice chat. Then check the game’s voice settings and any parental control restrictions.",
+      },
+      {
+        q: "Can I use a USB headset on Nintendo Switch?",
+        a: "Many USB headsets work when plugged into the dock’s USB port, and some games pick up their mic. Support varies by headset and game, so if a USB headset gives you sound but no mic, try a wired 3.5 mm headset in the console’s headphone jack instead.",
+      },
+      {
+        q: "How do I voice chat in Splatoon or Mario Kart?",
+        a: "On the original Switch, Nintendo’s own games use the Nintendo Switch Online app on your phone for voice chat. Your phone’s mic carries your voice, so test the phone or the headset you use with it.",
+      },
+    ],
+    related: [
+      "xbox-mic-test",
+      "ps5-mic-test",
+      "mic-test-android",
+      "mic-test-iphone",
+      "fix/mic-not-working",
+      "",
+    ],
+  },
+
+  {
+    slug: "steam-deck-mic-test",
+    group: "device",
+    tool: "mic",
+    nav: "Steam Deck mic test",
+    blurb: "Test the Steam Deck’s built-in mic or a headset, and fix voice chat.",
+    title: "Steam Deck Mic Test: Test the Built-in Mic or Your Headset",
+    description:
+      "How to test the microphone on Steam Deck. Use this page in the browser, check Steam’s voice and audio settings, and fix a headset mic that isn’t picked up.",
+    h1: "Steam Deck mic test",
+    lede: "Open this page in the Steam Deck’s browser, or switch to Desktop Mode, and test the mic below.",
+    introTitle: "Testing a mic on Steam Deck",
+    intro: [
+      "The Steam Deck has a built-in microphone, and its 3.5 mm jack supports headsets with a mic. You can test either one from this page: open it in a browser on the Deck, press “Test my mic” and speak. The panel names the microphone it’s using, so you can see straight away whether the Deck picked your headset or the built-in mic.",
+      "If the browser test works but voice chat in a game doesn’t, the problem is in Steam’s or the game’s settings. If the test shows no sound at all, check the input device and volume first.",
+    ],
+    stepsTitle: "How to test your mic on Steam Deck",
+    steps: [
+      {
+        title: "Run the test in a browser",
+        body: "In Game Mode, add a browser such as Chrome from the Discover store, or switch to Desktop Mode and use the browser there. Open this page, press “Test my mic”, allow microphone access, and speak. The meter should move.",
+      },
+      {
+        title: "Check the input device and volume",
+        body: "Press the Steam button, open Settings, then Audio, and check the input device and microphone volume. If a headset is plugged in, make sure the Deck is using it rather than the built-in mic, or the other way around if you want the internal one.",
+      },
+      {
+        title: "Test voice in Steam’s own settings",
+        body: "Steam’s Voice settings include a microphone test, where you can speak and hear or see whether Steam picks you up. Also check whether voice is set to push to talk, which only sends your voice while you hold the chosen button.",
+      },
+      {
+        title: "Check the game’s voice settings",
+        body: "Many games have their own voice chat input setting and a push to talk option. Pick the default device or your headset, and check the voice chat volume. Some Windows games running through Proton handle microphones less reliably, so a restart of the game after plugging in the headset can help.",
+      },
+      {
+        title: "Reseat the headset and restart",
+        body: "Unplug the headset and push it back in fully, so the jack detects the mic. If the mic still isn’t found, restart the Steam Deck. Keep SteamOS up to date too, since updates often fix audio problems.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Does the Steam Deck have a microphone?",
+        a: "Yes. The Steam Deck has a built-in microphone, and its 3.5 mm headphone jack supports headsets with a mic. The Deck uses one at a time, so check which input is selected in the audio settings.",
+      },
+      {
+        q: "How do I test my mic on Steam Deck?",
+        a: "Open this page in a browser on the Deck, press “Test my mic” and speak. The panel shows which microphone is in use and the meter shows whether it hears you. Steam’s Voice settings also include a microphone test.",
+      },
+      {
+        q: "Why does my headset mic not work on Steam Deck?",
+        a: "Push the plug in fully, check that the headset is selected as the input in Settings, Audio, and make sure the headset’s own mute switch is off. Some headsets with separate mic and headphone plugs need an adapter to work in the Deck’s combined jack.",
+      },
+      {
+        q: "Why can’t people hear me in a game on Steam Deck?",
+        a: "If the browser test works, check the game’s voice settings and push to talk, and check Steam’s voice settings if you’re using Steam voice chat. Restarting the game after plugging in the headset often helps.",
+      },
+    ],
+    related: [
+      "how-to-test-mic-on-pc",
+      "discord-mic-test",
+      "fix/discord-mic-not-working",
+      "hear-yourself-mic-test",
+      "fix/mic-not-working",
+      "",
+    ],
+  },
 ];
