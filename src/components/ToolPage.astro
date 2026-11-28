@@ -7,6 +7,7 @@
 import Base from '../layouts/Base.astro';
 import MicTool from './MicTool.astro';
 import SpeakerTool from './SpeakerTool.astro';
+import WaterTool from './WaterTool.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import Related from './Related.astro';
 import Rich from './Rich.astro';
@@ -85,7 +86,7 @@ if (isHome) {
     },
   );
 } else {
-  if (page.tool === 'speaker') {
+  if (page.tool === 'speaker' || page.tool === 'water') {
     schema.push({
       '@context': 'https://schema.org',
       '@type': 'WebApplication',
@@ -123,9 +124,21 @@ if (page.faqs.length) {
 }
 
 const h2 = 'text-[1.75rem] font-bold leading-tight sm:text-3xl';
+/** Stable id for a guide heading, so sections can be linked to. */
+const anchor = (heading: string) =>
+  heading.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || undefined;
 ---
 
-<Base title={page.title} description={page.description} path={path} schema={schema} locale={locale} enSlug={enSlug}>
+<Base
+  title={page.title}
+  description={page.description}
+  path={path}
+  schema={schema}
+  locale={locale}
+  enSlug={enSlug}
+  ogImage={page.ogImage}
+  ogImageAlt={page.ogImage ? page.h1 : undefined}
+>
   <div class="container-page">
     {!isHome && <Breadcrumbs current={page.nav} locale={locale} />}
 
@@ -134,7 +147,15 @@ const h2 = 'text-[1.75rem] font-bold leading-tight sm:text-3xl';
       <p class="mx-auto mt-3 max-w-xl text-muted">{page.lede}</p>
     </header>
 
-    {page.tool === 'speaker' ? <SpeakerTool /> : <MicTool variant={page.tool} locale={locale} />}
+    {
+      page.tool === 'speaker' ? (
+        <SpeakerTool />
+      ) : page.tool === 'water' ? (
+        <WaterTool preset={page.toolPreset ?? 'phone'} />
+      ) : (
+        <MicTool variant={page.tool} locale={locale} />
+      )
+    }
 
     <div class="mx-auto mt-14 max-w-[44rem]">
       <div class="min-w-0">
@@ -169,7 +190,7 @@ const h2 = 'text-[1.75rem] font-bold leading-tight sm:text-3xl';
 
         {
           page.guide?.map((section, i) => (
-            <section class="mt-14" data-reveal={i > 0 ? '' : undefined}>
+            <section class="mt-14 scroll-mt-6" id={anchor(section.heading)} data-reveal={i > 0 ? '' : undefined}>
               <h2 class={h2}>{section.heading}</h2>
               <div class="prose-site mt-4">
                 {toBlocks(section.body).map((block) =>

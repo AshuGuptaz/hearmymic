@@ -8,8 +8,9 @@ import { tests } from './tests';
 import { platforms } from './platforms';
 import { fixes } from './fixes';
 import { speakers } from './speakers';
+import { water } from './water';
 
-export const pages: PageData[] = [...tests, ...speakers, ...platforms, ...fixes];
+export const pages: PageData[] = [...tests, ...speakers, ...water, ...platforms, ...fixes];
 
 const bySlug = new Map(pages.map((p) => [p.slug, p]));
 

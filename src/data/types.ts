@@ -22,7 +22,11 @@ export interface PageData {
   slug: string;
   group: PageGroup;
   /** Which tool variant to embed. */
-  tool: 'mic' | 'camera' | 'speaker';
+  tool: 'mic' | 'camera' | 'speaker' | 'water';
+  /** Optional tool preset, e.g. the AirPods variant of the water eject tool. */
+  toolPreset?: 'airpods';
+  /** Optional share image in /public, 1200×630, e.g. "/og-water-eject.png". */
+  ogImage?: string;
   /** Short label for navigation, breadcrumbs and "Related tests". */
   nav: string;
   /** One line shown on related cards. */
@@ -49,4 +53,4 @@ export interface PageData {
  * Structure (group, tool, related links) is inherited from the English page.
  * `slug` is the localized URL path without the language prefix.
  */
-export type PageTranslation = Omit<PageData, 'group' | 'tool' | 'related'>;
+export type PageTranslation = Omit<PageData, 'group' | 'tool' | 'toolPreset' | 'related'>;

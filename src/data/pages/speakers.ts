@@ -276,6 +276,7 @@ export const speakers: PageData[] = [
           "- Volume: press volume up while on this page and raise the slider here.",
           "- Bluetooth: if your phone is connected to earbuds, a car or a speaker, sound plays there instead. Turn Bluetooth off or switch the output in Control Center.",
           "- Speaker grilles: dust and lint can muffle sound. Gently clean the bottom grille and the earpiece slot with a soft, dry brush. Don’t push anything into them.",
+          "- Water in the speaker: if the sound turned muffled after a splash or rain, the [water eject tool](/water-eject) plays a 165 Hz tone to push it out of the grille.",
           "- Case and screen protector: a case that covers the bottom holes, or a protector that covers the earpiece, can make sound dull. Take them off to compare.",
           "- Mono Audio and balance: open Settings, then Accessibility, then Audio and Visual. Turn Mono Audio off for this test and centre the balance slider.",
           "- Restart: a restart clears many audio glitches.",

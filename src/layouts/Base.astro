@@ -19,9 +19,13 @@ interface Props {
   locale?: Locale;
   /** English slug of the page, when it has translations. Drives hreflang and the language switcher. */
   enSlug?: string;
+  /** Share image path, e.g. "/og-water-eject.png". Defaults to the site image. */
+  ogImage?: string;
+  /** Alt text for a custom share image. */
+  ogImageAlt?: string;
 }
 
-const { title, description, path, schema = [], noindex = false, locale = defaultLocale, enSlug } = Astro.props;
+const { title, description, path, schema = [], noindex = false, locale = defaultLocale, enSlug, ogImage: ogImagePath, ogImageAlt } = Astro.props;
 const t = ui[locale];
 const meta = localeMeta[locale];
 const abs = (p: string) => new URL(p, site.url).href;
@@ -40,7 +44,7 @@ const switcher = locales.map((l) => ({
   current: l === locale,
 }));
 const canonical = new URL(path, site.url).href;
-const ogImage = new URL(site.ogImage, site.url).href;
+const ogImage = new URL(ogImagePath ?? site.ogImage, site.url).href;
 
 ---
 
@@ -73,7 +77,7 @@ const ogImage = new URL(site.ogImage, site.url).href;
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={t.ogImageAlt} />
+    <meta property="og:image:alt" content={ogImageAlt ?? t.ogImageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
