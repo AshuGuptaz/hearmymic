@@ -732,7 +732,7 @@ export const platforms: PageData[] = [
     description:
       "How to test your mic on PS5. Check your headset on a computer first, then use the console’s mic level check, input device and mic status settings.",
     h1: "PS5 mic test",
-    lede: "Check that your PS5 headset mic works, on the console and off it. Start with the quick test below, then follow the console steps.",
+    lede: "To test your mic on PS5, open Settings, then Sound, then Microphone, and use Adjust Microphone Level: speak and watch the meter move. To test the headset itself, use the quick test below.",
     introTitle: "Two places to test a PS5 mic",
     intro: [
       "A PS5 mic can fail in two places: the headset itself, or the console’s settings. The test above covers the first. Plug the same headset into a computer or phone and press “Test my mic”. If the meter moves, the microphone works, and the problem is on the console.",
@@ -761,7 +761,33 @@ export const platforms: PageData[] = [
         body: "Open Settings, then Users and Accounts, then Privacy, and check the communication settings. A child account may need a parent to allow voice chat.",
       },
     ],
+    guide: [
+      {
+        heading: "Headset mic or controller mic: which one is the PS5 using?",
+        body: [
+          "The DualSense controller has its own microphone, so the PS5 always has one. When you plug a headset into the controller’s 3.5 mm jack, the console normally switches to the headset’s mic. A USB or wireless headset with a dongle shows up as its own input device.",
+          "If people hear room noise or your TV instead of your voice, the console is probably still using the controller’s mic. Open Settings, then Sound, then Microphone, and set Input Device to your headset.",
+        ],
+      },
+      {
+        heading: "Why your PS5 mic is muted every time you log in",
+        body: [
+          "The PS5 has a setting that decides whether your mic starts muted or unmuted. Open Settings, then Sound, then Microphone, and look for Microphone Status When Logged In. If it’s set to Mute, the mute button glows orange every time you start the console. Set it to Unmute if you want your mic on by default.",
+        ],
+      },
+      {
+        heading: "Can you hear yourself on PS5? (mic monitoring)",
+        body: [
+          "Hearing your own voice in the headset is called mic monitoring or sidetone. On PS5 it depends on the headset rather than the console. Some headsets have a sidetone option in their own app, on a button, or in the console’s settings for that headset. Many don’t offer it at all.",
+          "If yours doesn’t, you can still check how you sound: plug the headset into a computer and use the [hear yourself mic test](/hear-yourself-mic-test).",
+        ],
+      },
+    ],
     faqs: [
+      {
+        q: "Why does my PS5 mic keep muting itself?",
+        a: "Check Microphone Status When Logged In under Settings, Sound, Microphone. If it’s set to Mute, the console mutes your mic every time you log in. Also check the mute button under the DualSense touchpad, which glows orange while you’re muted.",
+      },
       {
         q: "How do I test my mic on PS5?",
         a: "Open Settings, then Sound, then Microphone, and use the microphone level option. Speak and watch the meter. You can also start a party with a friend and ask if they can hear you.",
