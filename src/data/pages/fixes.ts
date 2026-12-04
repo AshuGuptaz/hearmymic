@@ -4,6 +4,7 @@ import type { PageData } from '../types';
 export const fixes: PageData[] = [
   {
     slug: "fix/mic-not-working",
+    updated: "2026-12-04",
     group: "fix",
     tool: "mic",
     nav: "Mic not working",
@@ -76,6 +77,34 @@ export const fixes: PageData[] = [
       },
     ],
     faqs: [
+      {
+        q: "Is my microphone muted?",
+        a: "Run the test above and speak. If the level meter moves, your mic isn’t muted at the system level. If it stays flat, check for a mute switch on the headset or cable, a mic-mute key on your laptop (often with a light), and the mute button inside the app you’re using. The [is my mic working](/is-my-mic-working) page walks through it.",
+      },
+      {
+        q: "Why is my mic turned off, and how do I turn it back on?",
+        a: "A mute key, a Windows or macOS privacy setting, or a disabled device can switch a mic off, and updates sometimes do it too. On Windows 11, open Settings, System, Sound, select your mic under Input and make sure it’s allowed, then check Settings, Privacy & security, Microphone. On a Mac, check System Settings, Privacy & Security, Microphone for the app you’re using.",
+      },
+      {
+        q: "How do I restart my mic?",
+        a: "There’s no restart button, but you can get the same effect. Unplug the mic and plug it back in, or turn a wireless headset off and on. On Windows, you can also disable and re-enable it in Device Manager under Audio inputs and outputs. Then quit and reopen the app you’re using. If that doesn’t help, restart the computer.",
+      },
+      {
+        q: "Why does my mic not work on anything?",
+        a: "If it fails in every app and in this test, the problem is below the app level: the hardware, the connection, a system privacy setting, a disabled device or the driver. Try the mic on another computer or phone. If it fails there too, the mic or its cable is faulty. If it works there, go through the system steps above on the first device.",
+      },
+      {
+        q: "Where do I find my mic settings?",
+        a: "On Windows 11: Settings, System, Sound, then your mic under Input. On a Mac: System Settings, Sound, Input. App permissions are under Privacy & security (Windows) or Privacy & Security (Mac). On an iPhone: Settings, Privacy & Security, Microphone. On Android: Settings, Apps, choose the app, then Permissions. Apps like Zoom and Discord also have their own audio settings.",
+      },
+      {
+        q: "How do I reset all mic settings?",
+        a: "On Windows 11, open Settings, System, Sound, Volume mixer and use Reset to return sound devices and volumes for all apps to the defaults. Then pick your mic again under Input. On a Mac there’s no single reset: choose the mic again in System Settings, Sound, Input, and re-allow your apps in Privacy & Security, Microphone. In an app, its own audio settings usually have a default option.",
+      },
+      {
+        q: "How do I clean my microphone?",
+        a: "Turn the device off, then gently brush the mic opening with a dry, soft brush, such as a clean toothbrush. Don’t use liquids, compressed air at close range or anything sharp, which can push dirt in or damage the mic. On a headset, wipe the foam cover or replace it. A blocked opening makes you sound muffled or quiet rather than silent.",
+      },
       {
         q: "Why is my mic not working on Windows 11?",
         a: "Check Settings, Privacy & security, Microphone, and make sure Microphone access and “Let desktop apps access your microphone” are on. Then open Settings, System, Sound, select your mic under Input and check that it isn’t disabled and the input volume is above zero.",
