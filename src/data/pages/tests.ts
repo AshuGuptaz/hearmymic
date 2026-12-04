@@ -385,6 +385,22 @@ export const tests: PageData[] = [
         a: "Not live. Through speakers, the mic picks up its own sound and it builds into a howl. Use the 5 second recording instead: it plays back after you’ve stopped talking, so there’s nothing to feed back. The [mic test with playback](/mic-test-with-playback) page explains how to get the most from it.",
       },
       {
+        q: "What is it called when you can hear yourself talk?",
+        a: "Hearing your own voice in your headphones or phone earpiece is called sidetone, or mic monitoring. Phones and many headsets add a little on purpose so you don’t shout. If your voice comes back with a delay, like an echo, that’s usually echo from the other person’s speakers, which is a different problem: see [why does my mic echo](/fix/mic-echo).",
+      },
+      {
+        q: "Why can’t I hear myself?",
+        a: "Most computers, apps and headsets don’t play your voice back unless you turn it on, so not hearing yourself is normal. To hear yourself here, put on headphones and switch on “Hear yourself live”. If you still hear nothing, check that the level meter moves and that sound is going to the headphones you’re wearing.",
+      },
+      {
+        q: "Why do I hear myself when I talk, and how do I stop it?",
+        a: "If it’s instant and quiet, it’s sidetone or mic monitoring, and you can turn it down in your headset’s app or in Windows. Our guide to [hearing your mic in your headphones](/fix/hear-my-mic-in-headphones) shows how to switch it off. If it’s delayed, like an echo on a call, the other person’s speakers are usually feeding your voice back to you. Ask them to use headphones, and see [why does my mic echo](/fix/mic-echo).",
+      },
+      {
+        q: "Can I test my phone’s microphone and hear myself online?",
+        a: "Yes. Open this page in your phone’s browser, plug in wired earphones, and switch on “Hear yourself live”. Bluetooth earbuds work too, with more delay. There are step-by-step pages for the [iPhone](/mic-test-iphone) and [Android](/mic-test-android).",
+      },
+      {
         q: "Why should I use headphones for this test?",
         a: "Without them, your microphone picks up its own sound from your speakers, which is amplified and picked up again. That loop turns into a loud howl within a second or two. Headphones keep the sound out of the mic.",
       },

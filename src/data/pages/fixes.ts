@@ -286,6 +286,7 @@ export const fixes: PageData[] = [
 
   {
     slug: "fix/mic-echo",
+    updated: "2026-12-04",
     group: "fix",
     tool: "mic",
     nav: "Mic echo",
@@ -357,6 +358,10 @@ export const fixes: PageData[] = [
       {
         q: "My recordings sound echoey even though I’m not on a call. Why?",
         a: "That’s your room, not an electronic echo. Sound bounces off hard walls, floors and desks before it reaches the mic. Move closer to the microphone, and add soft things to the room: curtains, a rug, even a duvet behind you makes an audible difference.",
+      },
+      {
+        q: "When I call someone, I hear myself. Why?",
+        a: "A quiet, instant copy of your voice in the earpiece is normal: phones and headsets play a little of it back on purpose, which is called sidetone. A delayed echo of your voice comes from the other end. Your voice plays from their speaker, their microphone picks it up, and it travels back to you. Ask them to turn off speakerphone, lower their volume or use headphones. On a mobile call, a weak signal can make the echo worse.",
       },
       {
         q: "Why do I hear myself in my own headphones?",
