@@ -100,12 +100,23 @@ const ogImage = new URL(ogImagePath ?? site.ogImage, site.url).href;
 
     {schema.map((item) => <script is:inline type="application/ld+json" set:html={JSON.stringify(item)} />)}
 
-    {/* Google tag (GTM-5ZJCH8G2) */}
-    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-5ZJCH8G2"></script>
+    {/* Google tag (GTM-5ZJCH8G2). The dataLayer is set up right away so nothing is lost,
+        and the tag script itself loads after the page's load event to keep it off the
+        critical path. */}
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      (function () {
+        function loadTag() {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5ZJCH8G2';
+          document.head.appendChild(s);
+        }
+        if (document.readyState === 'complete') loadTag();
+        else window.addEventListener('load', loadTag, { once: true });
+      })();
     </script>
     <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3892437184117131" crossorigin="anonymous"></script>
   </head>
