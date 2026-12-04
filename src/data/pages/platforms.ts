@@ -560,7 +560,7 @@ export const platforms: PageData[] = [
     description:
       "How to test your mic on Xbox One and Xbox Series X|S. Check your headset on a computer first, then test it in party chat and set mic monitoring on the console.",
     h1: "Xbox mic test",
-    lede: "Check that your Xbox headset mic works, on the console and off it. Start with the quick test below, then follow the console steps.",
+    lede: "To test your mic on Xbox One or Series X|S, start a party by yourself and watch your gamertag light up as you talk, or turn on mic monitoring to hear your own voice. To test the headset itself, use the quick test below.",
     introTitle: "Two places to test an Xbox headset",
     intro: [
       "An Xbox headset can fail in two different places: the headset itself, or the console’s settings. The test above covers the first. Plug the same headset into a computer or phone, run the test, and if the meter moves, the microphone is fine and the problem is on the console.",
@@ -589,7 +589,30 @@ export const platforms: PageData[] = [
         body: "Open Settings, then Account, then Privacy & online safety, and make sure voice communication isn’t blocked. If you’re on a child account, a parent may need to allow it.",
       },
     ],
+    guide: [
+      {
+        heading: "What is mic monitoring on Xbox?",
+        body: [
+          "Mic monitoring sends a little of your own voice back into your headset while you talk. It doesn’t change what other players hear. It’s there so you don’t shout with closed headphones on, and it doubles as a quick mic test: if you can hear yourself, the console is receiving your mic.",
+          "- In Settings: open Settings, then General, then Volume & audio output, and raise Mic monitoring. Recent system versions also put it in the guide’s audio controls.",
+          "- Xbox Wireless Headset: its mic monitoring level is set in the Xbox Accessories app, together with its other audio settings.",
+          "- Other headsets: some handle this themselves, often called sidetone, with a button or their own app. On those, the console setting may do nothing.",
+          "If you hear nothing even with mic monitoring turned up, check the headset’s mute switch, then [test the headset on a computer](/online-mic-test) to rule the console out.",
+        ],
+      },
+      {
+        heading: "Xbox One and Series X|S: what’s different",
+        body: [
+          "Testing a mic works the same way on Xbox One, Series X and Series S. The difference is how a wired headset connects. The first Xbox One controllers, sold before mid-2015, have no 3.5 mm jack, so a wired headset needs the Xbox Stereo Headset Adapter. Later Xbox One controllers and every Series X|S controller have the jack built in.",
+          "If you use a wireless headset with a USB dongle, the dongle has to be plugged into the console, not your PC, and the headset has to be switched to Xbox mode if it has one.",
+        ],
+      },
+    ],
     faqs: [
+      {
+        q: "What is mic monitoring on Xbox?",
+        a: "A setting that plays your own voice back into your headset as you speak, so you can hear how loud you are. It doesn’t affect what other players hear. Find it under Settings, General, Volume & audio output.",
+      },
       {
         q: "How do I test my mic on Xbox One?",
         a: "Start a party chat by yourself and speak. Watch the indicator next to your gamertag, which reacts when the console hears you. You can also turn up Mic monitoring under Settings, General, Volume & audio output to hear your own voice through the headset.",

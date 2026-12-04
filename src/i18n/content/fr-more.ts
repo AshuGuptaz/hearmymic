@@ -124,17 +124,17 @@ export const frMore: Record<string, PageTranslation> = {
     slug: 'micro-ne-fonctionne-pas',
     nav: 'Micro qui ne fonctionne pas',
     blurb: 'Une liste de vérifications pas à pas pour un micro qui reste muet.',
-    title: 'Micro qui ne fonctionne pas ? Comment le réparer',
+    title: 'Mon micro ne marche pas ? 5 solutions (PC, casque, téléphone)',
     description:
-      'Votre micro ne fonctionne pas ? Suivez cette liste : sourdine, bon périphérique d’entrée, autorisations du navigateur et du système, applications.',
-    h1: 'Micro qui ne fonctionne pas ? Voici comment le réparer',
-    lede: 'Lancez le test ci-dessous, puis parcourez la liste. La plupart des micros muets se règlent dès les trois premières étapes.',
+      'Micro qui ne marche pas ou ne fonctionne plus ? Testez-le ici, puis suivez 5 solutions : sourdine, bon micro, autorisations, Windows, casque et téléphone.',
+    h1: 'Mon micro ne marche pas : comment le réparer',
+    lede: 'Lancez le test ci-dessous, puis suivez la liste. Que votre micro ne marche pas du tout ou ne fonctionne plus depuis peu, la plupart des cas se règlent dès les trois premières étapes.',
     introTitle: 'Commencez par trouver d’où vient le problème',
     intro: [
       'Un micro qui « ne marche pas » fonctionne généralement très bien et se trouve bloqué quelque part en chemin : par un interrupteur de sourdine, par un mauvais appareil sélectionné, par une autorisation ou par une autre application. Le test ci-dessus vous aide à cerner rapidement la cause.',
       'Si le test ne démarre pas, le message affiché vous indique si le micro est bloqué, absent ou occupé. Si le test démarre mais que l’indicateur reste plat, votre ordinateur voit un micro et n’en reçoit que du silence, ce qui pointe vers un interrupteur de sourdine, un réglage de volume ou le mauvais appareil.',
     ],
-    stepsTitle: 'Réparer un micro qui ne fonctionne pas',
+    stepsTitle: 'Réparer un micro qui ne marche pas',
     steps: [
       {
         title: 'Vérifiez la sourdine physique et la connexion',
@@ -157,7 +157,53 @@ export const frMore: Record<string, PageTranslation> = {
         body: 'Quittez Zoom, Teams, Discord, les logiciels d’enregistrement et les autres onglets du navigateur qui pourraient occuper le micro. Si rien ne change, redémarrez le navigateur, puis l’ordinateur. Cela débloque des périphériques audio coincés plus souvent qu’on ne le croit.',
       },
     ],
+    guide: [
+      {
+        heading: 'Micro détecté mais ne fonctionne pas',
+        body: [
+          'Si votre ordinateur affiche bien le micro mais que personne ne vous entend, le micro est reconnu et le son se perd en chemin. Trois causes reviennent presque toujours :',
+          '- Volume à zéro : le volume d’entrée est au minimum ou l’appareil est désactivé dans les réglages son.',
+          '- Mauvaise entrée : l’application écoute un autre micro, par exemple celui de la webcam au lieu de celui du casque.',
+          '- Autorisation : Windows ou macOS interdit à cette application d’utiliser le micro.',
+          'Pour savoir en quelques secondes si le son arrive vraiment, utilisez la page [Mon micro fonctionne-t-il ?](/is-my-mic-working) : si l’indicateur bouge, le micro va bien et le problème vient de l’application.',
+        ],
+      },
+      {
+        heading: 'Mon micro ne fonctionne pas sur mon PC (Windows 10 et 11)',
+        body: [
+          '- Confidentialité : ouvrez Paramètres, Confidentialité et sécurité, Microphone (sous Windows 10 : Paramètres, Confidentialité, Microphone). Activez l’accès au microphone, l’accès pour les applications et, plus bas, l’accès pour les applications de bureau.',
+          '- Micro désactivé : ouvrez Paramètres, Système, Son, puis Plus de paramètres de son. Dans l’onglet Enregistrement, faites un clic droit dans la liste, cochez Afficher les périphériques désactivés, puis réactivez votre micro s’il apparaît en gris.',
+          '- Pilote : ouvrez le Gestionnaire de périphériques, section Entrées et sorties audio, faites un clic droit sur le micro et choisissez Désinstaller l’appareil. Redémarrez : Windows le réinstalle automatiquement.',
+          '- Après une mise à jour : une mise à jour de Windows peut réinitialiser les autorisations ou changer le micro par défaut. C’est une cause fréquente d’un micro qui ne fonctionne plus du jour au lendemain.',
+        ],
+      },
+      {
+        heading: 'Le micro de mon casque ne marche pas',
+        body: [
+          '- Une seule prise jack : un casque avec une seule fiche jack à 4 contacts a besoin d’une prise casque-micro combinée. Sur un PC de bureau avec deux prises séparées (rose pour le micro, verte pour le son), il faut un adaptateur en Y, sinon le micro n’est pas relié.',
+          '- Bluetooth : le micro passe par le profil « mains libres ». Si l’ordinateur n’utilise que le profil audio stéréo, le micro n’existe pas pour lui. Choisissez l’entrée mains libres ou casque-micro.',
+          '- Sourdine du casque : beaucoup de casques gaming ont un bouton ou une molette de sourdine, et certains coupent le micro quand on relève la perche.',
+          'Pour vous entendre dans le casque pendant que vous parlez, essayez le [test micro pour s’entendre](/hear-yourself-mic-test).',
+        ],
+      },
+      {
+        heading: 'Mon micro ne marche pas sur mon téléphone',
+        body: [
+          '- iPhone : ouvrez Réglages, Confidentialité et sécurité, Micro, et activez l’application concernée. Retirez la coque et nettoyez doucement les grilles du micro.',
+          '- Android : ouvrez Paramètres, Applications, choisissez l’application, puis Autorisations, Micro, et autorisez-la. Sur Android 12 et plus, vérifiez aussi que l’accès au micro n’est pas coupé dans les réglages rapides.',
+          '- Écouteurs connectés : des écouteurs Bluetooth peuvent prendre le relais du micro du téléphone. Déconnectez-les pour tester le micro intégré.',
+        ],
+      },
+    ],
     faqs: [
+      {
+        q: 'Pourquoi mon micro ne marche plus du jour au lendemain ?',
+        a: 'Le plus souvent, une mise à jour du système ou d’un pilote a changé le micro par défaut ou réinitialisé les autorisations. Lancez le test pour voir quel micro est utilisé, puis vérifiez les réglages de confidentialité du microphone. Un casque branché puis débranché peut aussi laisser le système sur la mauvaise entrée.',
+      },
+      {
+        q: 'Mon micro est détecté mais ne fonctionne pas. Pourquoi ?',
+        a: 'Le système voit le micro mais n’en reçoit pas de son, ou l’application en écoute un autre. Vérifiez le volume d’entrée, choisissez le bon micro dans l’application et assurez-vous que celle-ci a l’autorisation d’utiliser le microphone.',
+      },
       {
         q: 'Le test indique « Votre micro est occupé ». Que signifie-t-il ?',
         a: 'Votre navigateur a trouvé le microphone mais n’a pas pu l’ouvrir, généralement parce qu’un autre programme en a l’usage exclusif. Fermez les applications de réunion, le chat vocal et les logiciels d’enregistrement, puis appuyez sur Réessayer. Sous Windows, redémarrer l’ordinateur libère un micro coincé.',
@@ -310,7 +356,7 @@ export const frMore: Record<string, PageTranslation> = {
       },
       {
         q: 'L’indicateur ne bouge pas. Que faire ?',
-        a: 'Vérifiez l’interrupteur de coupure de votre casque et la touche micro de votre ordinateur portable. Assurez-vous ensuite que le bon microphone est sélectionné dans le menu et que votre navigateur et votre système autorisent l’accès au micro.',
+        a: 'Vérifiez l’interrupteur de coupure de votre casque et la touche micro de votre ordinateur portable. Assurez-vous ensuite que le bon microphone est sélectionné dans le menu et que votre navigateur et votre système autorisent l’accès au micro. Si rien ne change, suivez le guide [micro qui ne fonctionne pas](/fix/mic-not-working).',
       },
       {
         q: 'Mon micro fonctionne ici, mais on ne m’entend pas dans mon application d’appel.',
