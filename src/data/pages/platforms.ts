@@ -552,6 +552,7 @@ export const platforms: PageData[] = [
 
   {
     slug: "xbox-mic-test",
+    updated: "2026-12-04",
     group: "device",
     tool: "mic",
     nav: "Xbox mic test",
@@ -724,6 +725,7 @@ export const platforms: PageData[] = [
 
   {
     slug: "ps5-mic-test",
+    updated: "2026-12-04",
     group: "device",
     tool: "mic",
     nav: "PS5 mic test",

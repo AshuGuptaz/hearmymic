@@ -46,6 +46,11 @@ export interface PageData {
   faqs: Faq[];
   /** Slugs of pages to link from the "Related tests" block. */
   related: string[];
+  /**
+   * Date of the last meaningful content change (YYYY-MM-DD), used as the sitemap's lastmod.
+   * Set it when the page's text changes; leave it out rather than guessing.
+   */
+  updated?: string;
 }
 
 /**

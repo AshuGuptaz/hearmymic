@@ -183,12 +183,13 @@ export const itMore: Record<string, PageTranslation> = {
 
   'webcam-test': {
     slug: 'test-webcam',
+    updated: '2026-12-04',
     nav: 'Test webcam',
     blurb: 'Guarda la tua fotocamera dal vivo e controlla inquadratura, luce e nitidezza.',
     title: 'Test webcam: controlla la tua fotocamera online (gratis, privato)',
     description:
       'Prova la tua webcam online con un clic. Anteprima dal vivo, risoluzione, inquadratura e illuminazione, e cambio di fotocamera. Nulla viene registrato o caricato.',
-    h1: 'Test webcam',
+    h1: 'Test webcam online',
     lede: 'Premi il pulsante per vedere cosa vede la tua fotocamera. L’anteprima resta sul tuo schermo e nulla viene registrato o caricato.',
     introTitle: 'Controlla la fotocamera prima che la veda qualcun altro',
     intro: [

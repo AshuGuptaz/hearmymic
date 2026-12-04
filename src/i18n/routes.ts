@@ -43,7 +43,8 @@ export function localizedPage(locale: Locale, enSlug: string): PageData {
   if (locale === defaultLocale) return en;
   const tr = translations[locale as TranslatedLocale][enSlug];
   if (!tr) throw new Error(`No ${locale} translation for "${enSlug}"`);
-  return { ...en, ...tr, related: en.related.filter((s) => hasTranslation(locale, s)) };
+  // `updated` belongs to each language version: a change to the English page doesn't date its translations.
+  return { ...en, ...tr, updated: tr.updated, related: en.related.filter((s) => hasTranslation(locale, s)) };
 }
 
 /** English slugs of every page that exists in a language. */

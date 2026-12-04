@@ -191,6 +191,7 @@ export const fixes: PageData[] = [
 
   {
     slug: "fix/mic-permission-blocked",
+    updated: "2026-12-04",
     group: "fix",
     tool: "mic",
     nav: "Mic permission blocked",
@@ -564,6 +565,7 @@ export const fixes: PageData[] = [
 
   {
     slug: "fix/airpods-mic-not-working",
+    updated: "2026-12-04",
     group: "fix",
     tool: "mic",
     nav: "AirPods mic not working",
@@ -681,6 +683,7 @@ export const fixes: PageData[] = [
 
   {
     slug: "fix/hyperx-mic-not-working",
+    updated: "2026-12-04",
     group: "fix",
     tool: "mic",
     nav: "HyperX mic not working",

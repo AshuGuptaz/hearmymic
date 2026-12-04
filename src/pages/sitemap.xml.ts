@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import { pages } from '../data/pages';
 import { site, utilityLinks } from '../data/site';
 import { defaultLocale, locales } from '../i18n/config';
-import { alternatesFor, hasTranslation, pathFor } from '../i18n/routes';
+import { alternatesFor, hasTranslation, localizedPage, pathFor } from '../i18n/routes';
 
 const abs = (path: string) => new URL(path, site.url).href;
 
@@ -26,15 +26,16 @@ export const GET: APIRoute = () => {
 
     for (const locale of locales.filter((l) => hasTranslation(l, page.slug))) {
       const path = pathFor(locale, page.slug);
-      const priority = page.slug === '' ? '1.0' : page.slug.includes('/') ? '0.6' : '0.8';
+      // lastmod only where a real content date is recorded; Google ignores dates that are never accurate.
+      const updated = localizedPage(locale, page.slug).updated;
       entries.push(
-        `  <url>\n    <loc>${abs(path)}</loc>\n${links ? links + '\n' : ''}    <priority>${priority}</priority>\n  </url>`,
+        `  <url>\n    <loc>${abs(path)}</loc>\n${updated ? `    <lastmod>${updated}</lastmod>\n` : ''}${links ? links + '\n' : ''}  </url>`,
       );
     }
   }
 
   for (const link of utilityLinks) {
-    entries.push(`  <url><loc>${abs(link.href)}</loc><priority>0.6</priority></url>`);
+    entries.push(`  <url><loc>${abs(link.href)}</loc></url>`);
   }
 
   return new Response(

@@ -122,6 +122,7 @@ export const frMore: Record<string, PageTranslation> = {
 
   'fix/mic-not-working': {
     slug: 'micro-ne-fonctionne-pas',
+    updated: '2026-12-04',
     nav: 'Micro qui ne fonctionne pas',
     blurb: 'Une liste de vérifications pas à pas pour un micro qui reste muet.',
     title: 'Mon micro ne marche pas ? 5 solutions (PC, casque, téléphone)',
@@ -229,12 +230,13 @@ export const frMore: Record<string, PageTranslation> = {
 
   'webcam-test': {
     slug: 'test-webcam',
+    updated: '2026-12-04',
     nav: 'Test webcam',
     blurb: 'Voyez votre caméra en direct et vérifiez cadrage, lumière et netteté.',
     title: 'Test webcam : vérifiez votre caméra en ligne (gratuit, privé)',
     description:
       'Testez votre webcam en ligne en un clic. Aperçu en direct, résolution, cadrage et éclairage, et changement de caméra. Rien n’est enregistré ni envoyé.',
-    h1: 'Test webcam',
+    h1: 'Test webcam en ligne',
     lede: 'Appuyez sur le bouton pour voir ce que voit votre caméra. L’aperçu reste sur votre écran, rien n’est enregistré ni envoyé.',
     introTitle: 'Vérifiez votre caméra avant que quelqu’un d’autre la voie',
     intro: [
@@ -314,6 +316,7 @@ export const frMore: Record<string, PageTranslation> = {
 
   'is-my-mic-working': {
     slug: 'mon-micro-fonctionne-t-il',
+    updated: '2026-12-04',
     nav: 'Mon micro fonctionne-t-il ?',
     blurb: 'Une vérification en un clic pour savoir si votre micro est activé et vous capte.',
     title: 'Mon micro fonctionne-t-il ? Vérifiez s’il est activé',

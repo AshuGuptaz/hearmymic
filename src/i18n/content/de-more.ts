@@ -183,146 +183,148 @@ export const deMore: Record<string, PageTranslation> = {
 
   'webcam-test': {
     slug: 'webcam-test',
+    updated: '2026-12-04',
     nav: 'Webcam-Test',
-    blurb: 'Sehen Sie Ihre Kamera live und prüfen Sie Bildausschnitt, Licht und Schärfe.',
+    blurb: 'Sieh deine Kamera live und prüfe Bildausschnitt, Licht und Schärfe.',
     title: 'Webcam-Test: Kamera online prüfen (kostenlos, privat)',
     description:
-      'Testen Sie Ihre Webcam online mit einem Klick: Live-Vorschau, Auflösung, Bildausschnitt und Licht prüfen. Nichts wird aufgezeichnet oder hochgeladen.',
+      'Teste deine Webcam online mit einem Klick: Live-Vorschau, Auflösung, Bildausschnitt und Licht prüfen. Nichts wird aufgezeichnet oder hochgeladen.',
     h1: 'Webcam-Test',
-    lede: 'Klicken Sie auf die Schaltfläche, um zu sehen, was Ihre Kamera sieht. Die Vorschau bleibt auf Ihrem Bildschirm, nichts wird aufgezeichnet oder hochgeladen.',
-    introTitle: 'Prüfen Sie Ihre Kamera, bevor andere sie sehen',
+    lede: 'Klick auf die Schaltfläche, um zu sehen, was deine Kamera sieht. Die Vorschau bleibt auf deinem Bildschirm, nichts wird aufgezeichnet oder hochgeladen.',
+    introTitle: 'Prüf deine Kamera, bevor andere sie sehen',
     intro: [
-      'Dieser Webcam-Test öffnet Ihre Kamera im Browser und zeigt eine Live-Vorschau, damit Sie das Bild vor einem Meeting, einem Stream oder einem Vorstellungsgespräch prüfen können. Er funktioniert mit eingebauten Laptop-Kameras, USB-Webcams, Handykameras und virtuellen Kameras.',
-      'Neben dem Video zeigt der Test auch einen Mikrofonpegel an, weil viele Videoprobleme in Wahrheit Kamera- und Mikrofonprobleme zugleich sind. Wenn Sie sich nur für das Bild interessieren, können Sie die Anzeige ignorieren.',
+      'Dieser Webcam-Test öffnet deine Kamera im Browser und zeigt eine Live-Vorschau, damit du das Bild vor einem Meeting, einem Stream oder einem Vorstellungsgespräch prüfen kannst. Er funktioniert mit eingebauten Laptop-Kameras, USB-Webcams, Handykameras und virtuellen Kameras.',
+      'Neben dem Video zeigt der Test auch einen Mikrofonpegel an, weil viele Videoprobleme in Wahrheit Kamera- und Mikrofonprobleme zugleich sind. Wenn dich nur das Bild interessiert, kannst du die Anzeige ignorieren.',
     ],
-    stepsTitle: 'So testen Sie Ihre Webcam online',
+    stepsTitle: 'So testest du deine Webcam online',
     steps: [
       {
         title: 'Auf „Kamera und Mikrofon testen“ klicken',
-        body: 'Ihr Browser fragt nach der Erlaubnis, die Kamera zu verwenden. Wählen Sie Zulassen. Erscheint auch eine Mikrofonabfrage, lassen Sie sie zu oder ignorieren Sie sie, wenn Sie nur das Bild prüfen möchten.',
+        body: 'Dein Browser fragt nach der Erlaubnis, die Kamera zu verwenden. Wähle Zulassen. Erscheint auch eine Mikrofonabfrage, lass sie zu oder ignoriere sie, wenn du nur das Bild prüfen möchtest.',
       },
       {
         title: 'Die Vorschau ansehen',
-        body: 'Sie sollten sich nach ein bis zwei Sekunden sehen. Die Vorschau ist gespiegelt, wie in den meisten Meeting-Apps. Andere sehen Sie seitenrichtig.',
+        body: 'Du solltest dich nach ein bis zwei Sekunden sehen. Die Vorschau ist gespiegelt, wie in den meisten Meeting-Apps. Andere sehen dich seitenrichtig.',
       },
       {
         title: 'Die Auflösung prüfen',
-        body: 'Das Feld unter dem Tool zeigt die Auflösung, die Ihr Browser erhalten hat. Eine moderne Webcam liefert normalerweise 720p oder 1080p. Ein deutlich kleinerer Wert kann auf eine einfache Kamera oder einen zu langsamen USB-Anschluss hinweisen.',
+        body: 'Das Feld unter dem Tool zeigt die Auflösung, die dein Browser erhalten hat. Eine moderne Webcam liefert normalerweise 720p oder 1080p. Ein deutlich kleinerer Wert kann auf eine einfache Kamera oder einen zu langsamen USB-Anschluss hinweisen.',
       },
       {
         title: 'Die richtige Kamera wählen',
-        body: 'Haben Sie mehrere Kameras, können Sie über ein Menü wechseln. So finden Sie heraus, welche die externe Webcam und welche die eingebaute Laptop-Kamera ist.',
+        body: 'Hast du mehrere Kameras, kannst du über ein Menü wechseln. So findest du heraus, welche die externe Webcam und welche die eingebaute Laptop-Kamera ist.',
       },
       {
         title: 'Den Test beenden',
-        body: 'Klicken Sie auf Stopp oder verlassen Sie die Seite. Die Kamera-LED Ihres Geräts sollte sofort ausgehen.',
+        body: 'Klick auf Stopp oder verlass die Seite. Die Kamera-LED deines Geräts sollte sofort ausgehen.',
       },
     ],
     guide: [
       {
         heading: 'So sieht ein gutes Webcam-Bild aus',
         body: [
-          '- Licht: Stellen Sie ein Fenster oder eine Lampe vor sich. Licht von hinten macht Sie zur Silhouette, egal wie gut die Kamera ist.',
-          '- Höhe: Das Objektiv sollte ungefähr auf Augenhöhe sein. Legen Sie einen Laptop auf ein paar Bücher.',
-          '- Abstand: Sitzen Sie etwa eine Armlänge entfernt, Kopf und Schultern im Bild.',
-          '- Schärfe: Wischen Sie das Objektiv mit einem weichen Tuch ab. Ein Fingerabdruck ist die häufigste Ursache für ein unscharfes Bild.',
-          '- Hintergrund: Die Vorschau zeigt genau, was andere hinter Ihnen sehen.',
+          '- Licht: Stell ein Fenster oder eine Lampe vor dich. Licht von hinten macht dich zur Silhouette, egal wie gut die Kamera ist.',
+          '- Höhe: Das Objektiv sollte ungefähr auf Augenhöhe sein. Leg einen Laptop auf ein paar Bücher.',
+          '- Abstand: Sitz etwa eine Armlänge entfernt, Kopf und Schultern im Bild.',
+          '- Schärfe: Wisch das Objektiv mit einem weichen Tuch ab. Ein Fingerabdruck ist die häufigste Ursache für ein unscharfes Bild.',
+          '- Hintergrund: Die Vorschau zeigt genau, was andere hinter dir sehen.',
         ],
       },
       {
         heading: 'Wenn das Bild schwarz bleibt',
         body: [
-          'Suchen Sie zuerst nach einer physischen Abdeckung. Viele Laptops haben einen Schieber oder eine Taste zum Ausschalten der Kamera, und eine externe Webcam hat manchmal eine Objektivkappe.',
-          'Schließen Sie dann alles, was die Kamera nutzen könnte: Zoom, Teams, FaceTime, OBS oder eine Kamera-App. Unter Windows kann eine Webcam immer nur von einer App verwendet werden.',
-          'Prüfen Sie schließlich die Berechtigungen. Ihr Browser braucht Kamerazugriff für diese Website, und Ihr Betriebssystem muss dem Browser die Kameranutzung erlauben.',
+          'Such zuerst nach einer physischen Abdeckung. Viele Laptops haben einen Schieber oder eine Taste zum Ausschalten der Kamera, und eine externe Webcam hat manchmal eine Objektivkappe.',
+          'Schließ dann alles, was die Kamera nutzen könnte: Zoom, Teams, FaceTime, OBS oder eine Kamera-App. Unter Windows kann eine Webcam immer nur von einer App verwendet werden.',
+          'Prüf schließlich die Berechtigungen. Dein Browser braucht Kamerazugriff für diese Website, und dein Betriebssystem muss dem Browser die Kameranutzung erlauben.',
         ],
       },
     ],
     faqs: [
       {
         q: 'Ist mein Webcam-Test privat?',
-        a: 'Ja. Das Video wird nur auf Ihrem eigenen Bildschirm angezeigt und geht nirgendwohin. Nichts wird aufgezeichnet, gespeichert oder an einen Server gesendet. Die Kamera schaltet sich aus, wenn Sie auf Stopp klicken oder die Seite verlassen.',
+        a: 'Ja. Das Video wird nur auf deinem eigenen Bildschirm angezeigt und geht nirgendwohin. Nichts wird aufgezeichnet, gespeichert oder an einen Server gesendet. Die Kamera schaltet sich aus, wenn du auf Stopp klickst oder die Seite verlässt.',
       },
       {
         q: 'Warum funktioniert meine Webcam im Test nicht?',
-        a: 'Übliche Ursachen sind eine Abdeckung oder Kamera-aus-Taste, eine andere App, die die Kamera schon nutzt, oder blockierte Berechtigungen. Schließen Sie andere Kamera-Apps, prüfen Sie die Website-Berechtigungen im Browser und die Kamera-Datenschutzeinstellungen Ihres Betriebssystems.',
+        a: 'Übliche Ursachen sind eine Abdeckung oder Kamera-aus-Taste, eine andere App, die die Kamera schon nutzt, oder blockierte Berechtigungen. Schließ andere Kamera-Apps, prüf die Website-Berechtigungen im Browser und die Kamera-Datenschutzeinstellungen deines Betriebssystems.',
       },
       {
         q: 'Warum ist das Bild gespiegelt?',
-        a: 'Die Vorschau ist wie ein Spiegel umgedreht, damit sich eine Bewegung nach links natürlich anfühlt. Bei einem Videoanruf sehen andere Sie seitenrichtig.',
+        a: 'Die Vorschau ist wie ein Spiegel umgedreht, damit sich eine Bewegung nach links natürlich anfühlt. Bei einem Videoanruf sehen andere dich seitenrichtig.',
       },
       {
         q: 'Wie teste ich eine externe Webcam?',
-        a: 'Schließen Sie sie an, starten Sie den Test und wählen Sie sie im Kamera-Menü aus. Erscheint sie nicht, versuchen Sie einen anderen USB-Anschluss und prüfen Sie, ob eine andere App sie verwendet.',
+        a: 'Schließ sie an, starte den Test und wähle sie im Kamera-Menü aus. Erscheint sie nicht, versuch einen anderen USB-Anschluss und prüf, ob eine andere App sie verwendet.',
       },
       {
         q: 'Kann ich die Kamera meines Handys testen?',
-        a: 'Ja. Öffnen Sie diese Seite im Browser Ihres Handys. Sie nutzt die Frontkamera, und über das Kamera-Menü können Sie meist zur Rückkamera wechseln.',
+        a: 'Ja. Öffne diese Seite im Browser deines Handys. Sie nutzt die Frontkamera, und über das Kamera-Menü kannst du meist zur Rückkamera wechseln.',
       },
       {
         q: 'Welche Auflösung hat meine Webcam?',
-        a: 'Das Feld unter dem Tool zeigt die Auflösung, die Ihr Browser von der Kamera erhalten hat. Der Test fordert 720p an, daher kann eine leistungsfähigere Kamera hier trotzdem 720p anzeigen. Meeting-Apps wählen ihre eigene Auflösung.',
+        a: 'Das Feld unter dem Tool zeigt die Auflösung, die dein Browser von der Kamera erhalten hat. Der Test fordert 720p an, daher kann eine leistungsfähigere Kamera hier trotzdem 720p anzeigen. Meeting-Apps wählen ihre eigene Auflösung.',
       },
     ],
   },
 
   'is-my-mic-working': {
     slug: 'funktioniert-mein-mikrofon',
+    updated: '2026-12-04',
     nav: 'Funktioniert mein Mikrofon?',
-    blurb: 'Ein Klick zeigt, ob Ihr Mikrofon an ist und Sie aufnimmt.',
+    blurb: 'Ein Klick zeigt, ob dein Mikrofon an ist und dich aufnimmt.',
     title: 'Funktioniert mein Mikrofon? Prüfen, ob es an ist',
     description:
-      'Finden Sie in Sekunden heraus, ob Ihr Mikrofon an ist und funktioniert. Sprechen Sie und beobachten Sie die Pegelanzeige. Kostenlos, im Browser.',
+      'Finde in Sekunden heraus, ob dein Mikrofon an ist und funktioniert. Sprich und beobachte die Pegelanzeige. Kostenlos, direkt im Browser.',
     h1: 'Funktioniert mein Mikrofon?',
-    lede: 'Klicken Sie auf die Schaltfläche und sagen Sie ein paar Worte. Bewegt sich die Anzeige, ist Ihr Mikrofon an und funktioniert.',
+    lede: 'Klick auf die Schaltfläche und sag ein paar Worte. Bewegt sich die Anzeige, ist dein Mikrofon an und funktioniert.',
     introTitle: 'Eine schnelle Ja-Nein-Antwort',
     intro: [
-      'Klicken Sie auf „Mikrofon testen“, erlauben Sie den Mikrofonzugriff und sprechen Sie. Die Pegelanzeige folgt Ihrer Stimme. Bewegt sie sich, ist Ihr Mikrofon an und Ihr Computer oder Handy hört es. Bleibt sie flach, zeigt Ihnen die Seite, wo Sie weitersuchen können.',
-      'Eine bewegte Anzeige beweist nur, dass Ihr Gerät das Mikrofon hört. Sie beweist nicht, dass eine App wie Zoom oder Discord dasselbe nutzt. Die schnellen Prüfungen unten decken auch das ab.',
+      'Klick auf „Mikrofon testen“, erlaube den Mikrofonzugriff und sprich. Die Pegelanzeige folgt deiner Stimme. Bewegt sie sich, ist dein Mikrofon an und dein Computer oder Handy hört es. Bleibt sie flach, zeigt dir die Seite, wo du weitersuchen kannst.',
+      'Eine bewegte Anzeige beweist nur, dass dein Gerät das Mikrofon hört. Sie beweist nicht, dass eine App wie Zoom oder Discord dasselbe nutzt. Die schnellen Prüfungen unten decken auch das ab.',
     ],
-    stepsTitle: 'So prüfen Sie, ob Ihr Mikrofon an ist',
+    stepsTitle: 'So prüfst du, ob dein Mikrofon an ist',
     steps: [
       {
         title: 'Test starten und sprechen',
-        body: 'Klicken Sie auf „Mikrofon testen“, wählen Sie Zulassen, wenn der Browser fragt, und sagen Sie einen Satz in normaler Lautstärke.',
+        body: 'Klick auf „Mikrofon testen“, wähle Zulassen, wenn der Browser fragt, und sag einen Satz in normaler Lautstärke.',
       },
       {
         title: 'Die Pegelanzeige beobachten',
-        body: 'Die Anzeige sollte mit Ihrer Stimme steigen und fallen und beim Sprechen etwa die mittlere bis obere Hälfte erreichen. Eine flache Anzeige bedeutet, dass kein Ton ankommt.',
+        body: 'Die Anzeige sollte mit deiner Stimme steigen und fallen und beim Sprechen etwa die mittlere bis obere Hälfte erreichen. Eine flache Anzeige bedeutet, dass kein Ton ankommt.',
       },
       {
         title: 'Aufnehmen und abspielen',
-        body: 'Nehmen Sie 5 Sekunden auf und spielen Sie sie ab. Hören Sie sich deutlich, funktioniert Ihr Mikrofon und nimmt auf, was Sie erwarten.',
+        body: 'Nimm 5 Sekunden auf und spiel sie ab. Hörst du dich deutlich, funktioniert dein Mikrofon und nimmt auf, was du erwartest.',
       },
       {
         title: 'Bei flacher Anzeige die Stummschaltung prüfen',
-        body: 'Suchen Sie einen Stummschalter an Ihrem Headset, eine Mikrofon-aus-Taste am Laptop und ein stummgeschaltetes Mikrofon in den Soundeinstellungen des Systems.',
+        body: 'Such einen Stummschalter an deinem Headset, eine Mikrofon-aus-Taste am Laptop und ein stummgeschaltetes Mikrofon in den Soundeinstellungen des Systems.',
       },
       {
-        title: 'Prüfen, ob Sie das richtige Mikrofon verwenden',
-        body: 'Haben Sie mehrere, erscheint ein Mikrofon-Menü. Wählen Sie das, in das Sie tatsächlich sprechen, etwa Ihr Headset, und versuchen Sie es erneut.',
+        title: 'Prüfen, ob du das richtige Mikrofon verwendest',
+        body: 'Hast du mehrere, erscheint ein Mikrofon-Menü. Wähl das, in das du tatsächlich sprichst, etwa dein Headset, und versuch es erneut.',
       },
     ],
     faqs: [
       {
         q: 'Woran erkenne ich, ob mein Mikrofon an ist?',
-        a: 'Starten Sie den Test und sprechen Sie. Bewegt sich die Pegelanzeige, ist das Mikrofon an und Ihr Gerät empfängt Ton. Manche Headsets haben auch eine LED oder einen Schalter, aber die Anzeige ist die zuverlässigste Prüfung.',
+        a: 'Starte den Test und sprich. Bewegt sich die Pegelanzeige, ist das Mikrofon an und dein Gerät empfängt Ton. Manche Headsets haben auch eine LED oder einen Schalter, aber die Anzeige ist die zuverlässigste Prüfung.',
       },
       {
         q: 'Die Anzeige bewegt sich nicht. Was nun?',
-        a: 'Prüfen Sie den Stummschalter am Headset und eine Mikrofon-aus-Taste am Laptop. Stellen Sie dann sicher, dass im Menü das richtige Mikrofon gewählt ist und dass Browser und Betriebssystem den Mikrofonzugriff erlauben.',
+        a: 'Prüf den Stummschalter am Headset und eine Mikrofon-aus-Taste am Laptop. Stell dann sicher, dass im Menü das richtige Mikrofon gewählt ist und dass Browser und Betriebssystem den Mikrofonzugriff erlauben.',
       },
       {
         q: 'Mein Mikrofon funktioniert hier, aber in meiner Anruf-App hört man mich nicht.',
-        a: 'Die App nutzt wahrscheinlich ein anderes Mikrofon oder hat keine Berechtigung. Öffnen Sie die Audioeinstellungen der App, wählen Sie das Mikrofon, das hier funktioniert hat, und prüfen Sie die Mikrofon-Datenschutzeinstellungen Ihres Systems für diese App.',
+        a: 'Die App nutzt wahrscheinlich ein anderes Mikrofon oder hat keine Berechtigung. Öffne die Audioeinstellungen der App, wähl das Mikrofon, das hier funktioniert hat, und prüf die Mikrofon-Datenschutzeinstellungen deines Systems für diese App.',
       },
       {
         q: 'Warum fragt der Browser immer wieder nach der Berechtigung?',
-        a: 'Browser fragen einmal pro Website und können sich Ihre Wahl merken, wenn Sie zulassen. Fragt er jedes Mal, löschen Ihre Datenschutzeinstellungen möglicherweise beim Schließen die Website-Berechtigungen.',
+        a: 'Browser fragen einmal pro Website und können sich deine Wahl merken, wenn du zulässt. Fragt er jedes Mal, löschen deine Datenschutzeinstellungen möglicherweise beim Schließen die Website-Berechtigungen.',
       },
       {
         q: 'Kann dieser Test mich aufnehmen?',
-        a: 'Nur für die 5-Sekunden-Wiedergabe und nur auf Ihrem eigenen Gerät. Nichts wird hochgeladen oder anderswo gespeichert, und die Aufnahme ist weg, wenn Sie die Seite verlassen.',
+        a: 'Nur für die 5-Sekunden-Wiedergabe und nur auf deinem eigenen Gerät. Nichts wird hochgeladen oder anderswo gespeichert, und die Aufnahme ist weg, wenn du die Seite verlässt.',
       },
     ],
   },

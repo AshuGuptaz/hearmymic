@@ -51,34 +51,51 @@ function toBlocks(lines: string[]): Block[] {
   return blocks;
 }
 
+const homeUrl = new URL(homePath(locale), site.url).href;
+/** Stable ids so the entities on different pages describe the same site and publisher. */
+const orgId = new URL('/#organization', site.url).href;
+const websiteId = `${homeUrl}#website`;
+const browserRequirements = {
+  mic: 'Requires JavaScript and a browser with microphone support.',
+  camera: 'Requires JavaScript and a browser with camera and microphone support.',
+  speaker: 'Requires JavaScript and a browser with Web Audio support.',
+  water: 'Requires JavaScript and a browser with Web Audio support.',
+}[page.tool];
+
 const schema: object[] = [];
 if (isHome) {
   schema.push(
     {
       '@context': 'https://schema.org',
       '@type': 'WebApplication',
+      '@id': `${homeUrl}#webapp`,
       name: site.name,
-      url: new URL(homePath(locale), site.url).href,
+      url: homeUrl,
       description: page.description,
       applicationCategory: 'UtilitiesApplication',
       operatingSystem: 'Any',
-      browserRequirements: 'Requires JavaScript and a browser with microphone support.',
+      browserRequirements,
       inLanguage: lang,
       isAccessibleForFree: true,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       featureList: t.featureList,
+      isPartOf: { '@id': websiteId },
+      publisher: { '@id': orgId },
     },
     {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
+      '@id': websiteId,
       name: site.name,
       alternateName: ['Hear My Mic', site.domain],
-      url: new URL(homePath(locale), site.url).href,
+      url: homeUrl,
       inLanguage: lang,
+      publisher: { '@id': orgId },
     },
     {
       '@context': 'https://schema.org',
       '@type': 'Organization',
+      '@id': orgId,
       name: site.name,
       alternateName: 'Hear My Mic',
       url: site.url,
@@ -86,20 +103,23 @@ if (isHome) {
     },
   );
 } else {
-  if (page.tool === 'speaker' || page.tool === 'water') {
+  // Every tool page gets WebApplication markup. Fix pages are troubleshooting guides, so they don't.
+  if (page.group !== 'fix') {
     schema.push({
       '@context': 'https://schema.org',
       '@type': 'WebApplication',
+      '@id': `${url}#webapp`,
       name: page.h1,
       url,
       description: page.description,
       applicationCategory: 'UtilitiesApplication',
       operatingSystem: 'Any',
-      browserRequirements: 'Requires JavaScript and a browser with Web Audio support.',
+      browserRequirements,
       inLanguage: lang,
       isAccessibleForFree: true,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      isPartOf: { '@type': 'WebSite', name: site.name, url: site.url },
+      isPartOf: { '@type': 'WebSite', '@id': websiteId, name: site.name, url: homeUrl },
+      publisher: { '@type': 'Organization', '@id': orgId, name: site.name, url: site.url },
     });
   }
   schema.push({
