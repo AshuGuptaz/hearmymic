@@ -195,10 +195,10 @@ export const fixes: PageData[] = [
     tool: "mic",
     nav: "Mic permission blocked",
     blurb: "Unblock microphone access in Chrome, Safari, Edge and Firefox.",
-    title: "Mic Permission Blocked? How to Allow Microphone Access",
+    title: "Microphone Access Blocked or Denied? How to Allow It",
     description:
-      "Microphone blocked in your browser? Here’s how to allow mic access in Chrome, Edge, Firefox and Safari, and in Windows, macOS, iPhone and Android.",
-    h1: "Microphone permission blocked? How to allow access",
+      "“Access to your microphone is blocked” or “access denied”? Here’s how to allow mic access in Chrome, Edge, Firefox, Safari, Windows, macOS, iPhone and Android.",
+    h1: "Microphone access blocked? How to allow it",
     lede: "If the test says access is blocked, your browser or your device is saying no on your behalf. Here’s how to change that.",
     introTitle: "Two places a microphone can be blocked",
     intro: [
@@ -226,6 +226,25 @@ export const fixes: PageData[] = [
       {
         title: "Check the system permission",
         body: "Windows 11: Settings, Privacy & security, Microphone, and turn on access for desktop apps. Mac: System Settings, Privacy & Security, Microphone, and enable your browser. Then quit and reopen the browser.",
+      },
+    ],
+    guide: [
+      {
+        heading: "What the error messages mean",
+        body: [
+          "Different browsers and sites word the same problem differently. They all mean the page asked for the microphone and got a no, from you, the browser or the system.",
+          "- “Access to your microphone is blocked”: the site is on the browser’s block list, usually because Block was chosen once. Change the site’s Microphone setting to Allow using the steps above, then reload.",
+          "- “Microphone access denied”: the same refusal, often from a web app. If the browser shows the site as allowed, the denial is coming from Windows or macOS, so check the system permission in the last step.",
+          "- “Microphone access wasn’t granted”: the request was dismissed or refused. Look for a crossed-out mic icon in the address bar, set it to Allow, and reload.",
+          "- “Permission denied” or NotAllowedError: the technical name for the same refusal. Developers see it in the browser console, and the fix is the same.",
+          "If the browser says the site is allowed but the error persists, the block is almost always at the system level, or another app has the mic in exclusive use. See [mic not working](/fix/mic-not-working) for the second case.",
+        ],
+      },
+      {
+        heading: "Blocked in only one app or website",
+        body: [
+          "Permission is granted per site and per app, never globally. Allowing the microphone on this page doesn’t allow it on Zoom’s or Discord’s website, and allowing Chrome in Windows doesn’t allow the Zoom desktop app. Repeat the same steps for the site or app that’s failing.",
+        ],
       },
     ],
     faqs: [
@@ -549,9 +568,9 @@ export const fixes: PageData[] = [
     tool: "mic",
     nav: "AirPods mic not working",
     blurb: "Fix an AirPods mic that people can’t hear, on iPhone, Mac and Windows.",
-    title: "AirPods Mic Not Working? How to Fix It and Test Your Mic",
+    title: "AirPods Mic Not Working on Calls? How to Fix and Test It",
     description:
-      "AirPods mic not working or people can’t hear you? Test your AirPods mic here, then fix ear detection, the microphone setting, a blocked mic and app permissions.",
+      "AirPods, AirPods Pro or AirPods 4 mic not working on calls or Discord? Test it here, then fix stem mute, ear detection, the mic setting and app permissions.",
     h1: "AirPods mic not working? Here’s how to fix it",
     lede: "Test your AirPods mic below, then work down the list. Most AirPods mic problems are a blocked mic, a setting or a permission, not a broken AirPod.",
     introTitle: "Test first, then fix the right thing",
@@ -592,6 +611,24 @@ export const fixes: PageData[] = [
     ],
     guide: [
       {
+        heading: "AirPods mic not working on calls",
+        body: [
+          "If your AirPods work for music but the other person can’t hear you on a call, check these first:",
+          "- Muted by the stem: on iOS 17 and later, pressing the stem of AirPods Pro, AirPods (3rd generation) or AirPods 4 during a call mutes your mic, and pressing again unmutes it. It’s easy to do by accident when you adjust an AirPod. Look for the mute icon on the call screen. You can change how it works in your AirPods settings under Call Controls.",
+          "- Call audio on the wrong device: during the call, tap the audio button on the call screen and choose your AirPods. If the call is going through the iPhone’s speaker, your voice isn’t going through the AirPods mic either.",
+          "- One AirPod in the case: with the Microphone setting on Always Left or Always Right, the mic only works when that AirPod is in your ear. Set it to Automatic.",
+          "- Mic mode: in Control Center during a call, Mic Mode can be set to Standard, Voice Isolation or Wide Spectrum. If people say you sound cut off or far away, try Standard.",
+        ],
+      },
+      {
+        heading: "AirPods mic not working on Discord",
+        body: [
+          "- On iPhone: open Settings, scroll to Discord and turn on Microphone. In Discord, check that you aren’t muted in the voice channel.",
+          "- On a Windows PC: Windows lists AirPods twice, once for listening and once as a headset with the mic, often named “Headset (AirPods Hands-Free)”. In Discord, open User Settings, Voice & Video, and set Input Device to that headset entry, not Default.",
+          "See [Discord mic not working](/fix/discord-mic-not-working) for input sensitivity and the other Discord settings.",
+        ],
+      },
+      {
         heading: "AirPods on a Mac or a Windows PC",
         body: [
           "On a Mac, open System Settings, Sound, Input, and choose your AirPods. On Windows, open Settings, System, Sound, and select the AirPods under Input. On Windows they can show up as a headset entry, and the headset mode used for calls has noticeably lower sound quality than normal listening. That’s a Bluetooth limit, not a fault.",
@@ -607,6 +644,10 @@ export const fixes: PageData[] = [
       },
     ],
     faqs: [
+      {
+        q: "Why can’t people hear me on calls with my AirPods?",
+        a: "The most common reasons are an accidental mute from pressing the stem (iOS 17 and later), call audio going to the iPhone instead of the AirPods, or the Microphone setting being on the side whose AirPod is in the case. Check the mute icon on the call screen, pick your AirPods in the call’s audio menu, and set Microphone to Automatic.",
+      },
       {
         q: "How do I test my AirPods mic?",
         a: "Connect them, press “Test my mic” on this page, and speak. Check that the panel shows your AirPods as the microphone and that the meter moves. Then record 5 seconds and play it back. On an iPhone, a Voice Memos recording is another good test.",
