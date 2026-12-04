@@ -644,15 +644,15 @@ export const fixes: PageData[] = [
     tool: "mic",
     nav: "HyperX mic not working",
     blurb: "Fix a HyperX headset mic that’s silent, on Cloud II, Cloud III, Alpha and more.",
-    title: "HyperX Cloud 2 Mic Not Working? 8 Fixes for Any HyperX Headset",
+    title: "HyperX Cloud 3 & Cloud 2 Mic Not Working? 8 Fixes",
     description:
-      "HyperX mic not working? Test it here, then check the mute switch, detachable mic, default input, Windows privacy and mic boost. Cloud II, III and Alpha.",
-    h1: "HyperX mic not working? Here’s how to fix it",
+      "HyperX Cloud 3 or Cloud 2 mic not working? Test it here, then check the mute button, detachable mic, input device, Windows privacy and mic boost.",
+    h1: "HyperX Cloud 3 or Cloud 2 mic not working? Here’s the fix",
     lede: "Plug your HyperX headset into your computer and test it below. The result tells you whether the mic is faulty or a setting is in the way.",
     introTitle: "Is it the headset or the settings?",
     intro: [
       "Most HyperX headset mics that “stop working” aren’t broken. The usual causes are a mute switch, a detachable mic that isn’t fully seated, a different device chosen as the input, or a Windows update that changed the microphone privacy settings. The test above separates the two cases quickly. Press “Test my mic”, speak, and check that the panel names your HyperX headset as the microphone. If the meter moves, the headset works and the problem is a setting. If it stays flat, work through the checks below.",
-      "These steps apply to the Cloud II (also written Cloud 2), Cloud III, Cloud Alpha, Cloud Stinger and most other HyperX headsets. Button positions and features differ by model, so check your headset’s manual if something below doesn’t match what you see.",
+      "These steps apply to the Cloud III (also written Cloud 3), Cloud II (Cloud 2), Cloud Alpha, Cloud Stinger and most other HyperX headsets. Button positions and features differ by model, so check your headset’s manual if something below doesn’t match what you see.",
     ],
     stepsTitle: "Fix a HyperX headset mic that isn’t working",
     steps: [
@@ -691,6 +691,17 @@ export const fixes: PageData[] = [
     ],
     guide: [
       {
+        heading: "HyperX Cloud III (Cloud 3) mic not working",
+        body: [
+          "The Cloud III has a detachable boom mic and a mic mute button on the ear cup with an LED. On the wired Cloud III, the LED is on when the mic is muted. So if the light is on, press the button once and test again. Then push the boom mic firmly into its jack until no gap shows, since a half-seated mic is the most common cause of a silent Cloud III.",
+          "- Mute button not working: first look at the LED. If it changes when you press the button but people still can’t hear you, the headset is fine and you’re muted somewhere else, in the app, in Windows or on a controller. If the LED never changes, try the other connection, USB or 3.5 mm, to see whether one of them works, then contact HyperX support.",
+          "- Microphone not detected: over USB, the Cloud III should appear as its own device under Input in Sound settings. If it doesn’t, try another USB port directly on the computer, not a hub, and reconnect any adapter firmly. Over 3.5 mm, it shares the computer’s headset jack, so a headphone-only jack gives you sound but no mic.",
+          "- Wired Cloud III on a PC: with a single 3.5 mm plug and a desktop PC that has separate pink and green jacks, you need a splitter, or use a USB connection instead.",
+          "- Mic works but not on Discord: the headset is fine. In Discord, open User Settings, then Voice & Video, and set Input Device to the HyperX headset instead of Default. See [Discord mic not working](/fix/discord-mic-not-working) for the other Discord settings.",
+          "If you use the Cloud III Wireless, check that the dongle is plugged in and the headset is paired to it, and update it with NGENUITY if HyperX offers a firmware update.",
+        ],
+      },
+      {
         heading: "HyperX Cloud II (Cloud 2) mic not working",
         body: [
           "The Cloud II has a detachable boom mic, and the usual problem is that the mic isn’t pushed fully into the jack on the left ear cup. If your Cloud II has the USB control box, check its mic mute switch too, and make sure Windows has the control box (not the laptop’s internal mic) selected as the input.",
@@ -711,6 +722,10 @@ export const fixes: PageData[] = [
       },
     ],
     faqs: [
+      {
+        q: "Why is my HyperX Cloud 3 mic not working?",
+        a: "Usually the mic is muted (on the wired Cloud III, the mute LED is on), the boom mic isn’t pushed in all the way, or the headset isn’t selected as the input device. Press the mute button so the LED goes off, reseat the mic, choose the headset under Input in your sound settings, and test it on this page.",
+      },
       {
         q: "Why is my HyperX Cloud 2 mic not working?",
         a: "Most often the detachable mic isn’t pushed in fully, a mute switch is on, or the headset isn’t selected as the input device. Reseat the mic, check every mute control, choose the headset in your sound settings, and test it on this page.",
