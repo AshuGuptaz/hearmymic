@@ -1,5 +1,6 @@
 ---
 import TextPage from '../components/TextPage.astro';
+import { site } from '../data/site';
 ---
 
 <TextPage
@@ -40,6 +41,12 @@ import TextPage from '../components/TextPage.astro';
   <p>
     <span translate="no">HearMyMic</span> is free to use, with no account and no sign-up. See the
     <a href="/privacy">privacy policy</a> for how your data is handled.
+  </p>
+
+  <h2>Who runs HearMyMic</h2>
+  <p>
+    <span translate="no">HearMyMic</span> is built and run by {site.owner.name}
+    (<a href={site.owner.linkedin} rel="me noopener">LinkedIn</a>).
   </p>
 
   <h2>Get in touch</h2>

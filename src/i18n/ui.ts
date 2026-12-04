@@ -1302,6 +1302,18 @@ const it: Ui = {
 export const ui: Record<Locale, Ui> = { en, es, fr, de, pt, ja, ko, it };
 
 /** Footer column headings per language. */
+/** Label before a page's last-updated date. */
+export const updatedLabels: Record<Locale, string> = {
+  en: 'Last updated',
+  es: 'Última actualización:',
+  fr: 'Mis à jour le',
+  de: 'Zuletzt aktualisiert:',
+  pt: 'Atualizado em',
+  ja: '最終更新日:',
+  ko: '최종 업데이트:',
+  it: 'Ultimo aggiornamento:',
+};
+
 export const groupLabels: Record<Locale, Record<PageGroup, string>> = {
   en: { test: 'Mic tests', speaker: 'Speaker tests', platform: 'Meeting and chat apps', device: 'Devices', fix: 'Troubleshooting' },
   es: { test: 'Tests de micrófono', speaker: 'Tests de altavoces', platform: 'Apps de reuniones y chat', device: 'Dispositivos', fix: 'Solución de problemas' },

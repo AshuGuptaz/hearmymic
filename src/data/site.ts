@@ -6,6 +6,11 @@ export const site = {
   tagline: 'Free online mic test',
   locale: 'en_US',
   contactEmail: 'hearmymicsupport@gmail.com',
+  /** The person behind the site, shown on /about and in the Organization structured data. */
+  owner: {
+    name: 'Ashutosh Gupta',
+    linkedin: 'https://www.linkedin.com/in/ashutoshguptaaz/',
+  },
   ogImage: '/og.png',
 
   /** Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX". Empty = no analytics. */
