@@ -19,6 +19,7 @@ import type { PageData } from '../types';
 export const water: PageData[] = [
   {
     slug: "water-eject",
+    updated: "2026-12-04",
     group: "speaker",
     tool: "water",
     ogImage: "/og-water-eject.png",
@@ -166,6 +167,18 @@ export const water: PageData[] = [
       {
         q: "Does water eject really work?",
         a: "It can help when water is sitting in the speaker grille, which is the usual cause of muffled sound after a splash. The tone moves the speaker and pushes air through the grille. It doesn’t dry the inside of the phone, and there’s no independent lab testing of these tones, so use it as a quick first step and then let the phone air-dry.",
+      },
+      {
+        q: "Is the water eject app free?",
+        a: "This page is free and needs no app: open it, tap Eject water, and the tone plays. Water eject apps in the App Store and Google Play vary. Many are free with ads, and some charge or ask for a subscription. A shortcut you build yourself in the Shortcuts app is free too.",
+      },
+      {
+        q: "What’s the best way to get water out of my phone?",
+        a: "Wipe the outside, take off the case, and play the water eject tone with the speaker facing down. Then tap the phone gently against your hand with the bottom edge down, and leave it somewhere dry with some airflow. Don’t use rice, a hairdryer, compressed air or cotton swabs, and wait before charging with a cable.",
+      },
+      {
+        q: "How do I remove a water eject shortcut?",
+        a: "Open the Shortcuts app, touch and hold the water eject shortcut, and tap Delete. If you also added it to your Home Screen, touch and hold that icon and choose the option to remove or delete it. Removing it doesn’t affect this page, which works without any shortcut.",
       },
       {
         q: "What frequency is used to eject water?",
@@ -361,6 +374,7 @@ const LAST_TESTED_IOS = "TODO";
 export const waterDrafts: PageData[] = [
   {
     slug: "water-eject-shortcut",
+    updated: "2026-12-04",
     group: "speaker",
     tool: "water",
     nav: "Water eject shortcut",
@@ -410,6 +424,10 @@ export const waterDrafts: PageData[] = [
       {
         q: "Why doesn’t the shortcut play sound?",
         a: "Check that your iPhone isn’t in Silent mode, and that the volume is up. The page needs a tap on Eject water to start, because browsers only play sound after you tap.",
+      },
+      {
+        q: "How do I delete the water eject shortcut?",
+        a: "Open the Shortcuts app, touch and hold the shortcut, and tap Delete. If you added it to your Home Screen, touch and hold that icon and choose the option to remove or delete it. This works the same for a shortcut you built and one you installed from a link.",
       },
     ],
     related: ["water-eject", "water-eject-airpods", "iphone-speaker-test", "speaker-test", "mic-test-iphone", ""],
