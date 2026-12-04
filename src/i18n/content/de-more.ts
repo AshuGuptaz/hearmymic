@@ -122,13 +122,14 @@ export const deMore: Record<string, PageTranslation> = {
 
   'fix/mic-not-working': {
     slug: 'mikrofon-funktioniert-nicht',
+    updated: '2026-12-04',
     nav: 'Mikrofon funktioniert nicht',
     blurb: 'Eine Schritt-für-Schritt-Checkliste für ein Mikrofon, das stumm bleibt.',
-    title: 'Mikrofon funktioniert nicht? So behebst du das Problem',
+    title: 'Mikrofon geht nicht? 5 Lösungen für PC, Headset und Handy',
     description:
-      'Mikrofon funktioniert nicht? Geh diese Checkliste durch: Stummschalter, das richtige Eingabegerät, Browser- und Systemberechtigungen und Apps, die das Mikrofon belegen.',
-    h1: 'Mikrofon funktioniert nicht? So behebst du es',
-    lede: 'Starte den Test unten und arbeite dann die Checkliste ab. Die meisten stummen Mikrofone sind nach den ersten drei Schritten repariert.',
+      'Mikrofon geht nicht oder funktioniert nicht mehr? Teste es hier und folge 5 Lösungen: Stummschaltung, richtiges Mikrofon, Berechtigungen, Headset und Handy.',
+    h1: 'Mikrofon funktioniert nicht: So behebst du es',
+    lede: 'Starte den Test unten und arbeite dann die Checkliste ab. Egal ob dein Mikrofon gar nicht geht oder plötzlich nicht mehr funktioniert: Die meisten Fälle sind nach den ersten drei Schritten gelöst.',
     introTitle: 'Finde zuerst heraus, wo das Problem liegt',
     intro: [
       'Ein Mikrofon, das „nicht funktioniert“, arbeitet meist einwandfrei und wird irgendwo unterwegs gestoppt: von einem Stummschalter, einem falsch gewählten Gerät, einer Berechtigung oder einer anderen App. Der Test oben hilft dir, das schnell einzugrenzen.',
@@ -157,7 +158,53 @@ export const deMore: Record<string, PageTranslation> = {
         body: 'Beende Zoom, Teams, Discord, Aufnahmesoftware und andere Browser-Tabs, die das Mikrofon belegen könnten. Ändert sich nichts, starte den Browser neu, danach den Computer. Das löst hängende Audiogeräte öfter, als man denkt.',
       },
     ],
+    guide: [
+      {
+        heading: 'Mikrofon wird erkannt, funktioniert aber nicht',
+        body: [
+          'Zeigt dein Computer das Mikrofon an, aber niemand hört dich, dann wird das Mikrofon erkannt und der Ton geht unterwegs verloren. Fast immer steckt eine dieser drei Ursachen dahinter:',
+          '- Lautstärke auf null: Die Eingangslautstärke steht ganz unten oder das Gerät ist in den Sound-Einstellungen deaktiviert.',
+          '- Falsche Eingabe: Die App hört auf ein anderes Mikrofon, zum Beispiel das der Webcam statt das des Headsets.',
+          '- Berechtigung: Windows oder macOS verbietet dieser App, das Mikrofon zu nutzen.',
+          'Ob überhaupt Ton ankommt, siehst du in Sekunden auf der Seite [Funktioniert mein Mikrofon?](/is-my-mic-working): Bewegt sich die Anzeige, ist das Mikrofon in Ordnung und das Problem liegt in der App.',
+        ],
+      },
+      {
+        heading: 'Mikrofon geht nicht am PC (Windows 10 und 11)',
+        body: [
+          '- Datenschutz: Öffne Einstellungen, Datenschutz und Sicherheit, Mikrofon (unter Windows 10: Einstellungen, Datenschutz, Mikrofon). Schalte den Mikrofonzugriff ein, den Zugriff für Apps und weiter unten auch den Zugriff für Desktop-Apps.',
+          '- Mikrofon deaktiviert: Öffne Einstellungen, System, Sound und dann Weitere Soundeinstellungen. Klick auf der Registerkarte Aufnahme mit rechts in die Liste, setz den Haken bei Deaktivierte Geräte anzeigen und aktiviere dein Mikrofon, wenn es grau erscheint.',
+          '- Treiber: Öffne den Geräte-Manager, Bereich Audioeingänge und -ausgänge, klick mit rechts auf das Mikrofon und wähl Gerät deinstallieren. Starte neu: Windows installiert es automatisch wieder.',
+          '- Nach einem Update: Ein Windows-Update kann die Berechtigungen zurücksetzen oder das Standardmikrofon ändern. Das ist eine häufige Ursache, wenn das Mikrofon von heute auf morgen nicht mehr funktioniert.',
+        ],
+      },
+      {
+        heading: 'Headset-Mikrofon funktioniert nicht',
+        body: [
+          '- Nur ein Klinkenstecker: Ein Headset mit einem einzigen 4-poligen Klinkenstecker braucht eine kombinierte Headset-Buchse. Hat dein PC zwei getrennte Buchsen (rosa für das Mikrofon, grün für den Ton), brauchst du einen Y-Adapter, sonst ist das Mikrofon nicht verbunden.',
+          '- Bluetooth: Das Mikrofon läuft über das Profil „Freisprechen“. Nutzt der Computer nur das Stereo-Profil, gibt es für ihn kein Mikrofon. Wähl den Eintrag Freisprechen oder Headset als Eingabe.',
+          '- Stummschaltung am Headset: Viele Gaming-Headsets haben eine Stummtaste oder ein Rädchen, und manche schalten das Mikrofon stumm, wenn du den Bügel hochklappst.',
+          'Wenn du dich beim Sprechen im Headset hören willst, probier den [Mikrofontest zum Selbsthören](/hear-yourself-mic-test).',
+        ],
+      },
+      {
+        heading: 'Mikrofon funktioniert nicht am Handy',
+        body: [
+          '- iPhone: Öffne Einstellungen, Datenschutz & Sicherheit, Mikrofon und schalte die betroffene App ein. Nimm die Hülle ab und reinige die Mikrofonöffnungen vorsichtig.',
+          '- Android: Öffne Einstellungen, Apps, wähl die App, dann Berechtigungen, Mikrofon, und erlaube den Zugriff. Prüf ab Android 12 außerdem, ob der Mikrofonzugriff in den Schnelleinstellungen ausgeschaltet ist.',
+          '- Verbundene Kopfhörer: Bluetooth-Kopfhörer können das Mikrofon des Handys übernehmen. Trenne sie, um das eingebaute Mikrofon zu testen.',
+        ],
+      },
+    ],
     faqs: [
+      {
+        q: 'Warum funktioniert mein Mikrofon plötzlich nicht mehr?',
+        a: 'Meist hat ein System- oder Treiber-Update das Standardmikrofon geändert oder die Berechtigungen zurückgesetzt. Starte den Test, um zu sehen, welches Mikrofon verwendet wird, und prüf dann die Mikrofon-Datenschutzeinstellungen. Auch ein Headset, das angesteckt und wieder abgezogen wurde, kann das System auf der falschen Eingabe lassen.',
+      },
+      {
+        q: 'Wie kann ich mein Mikrofon aktivieren?',
+        a: 'Unter Windows 11: Einstellungen, System, Sound, dein Mikrofon unter Eingabe auswählen und zulassen, dann Einstellungen, Datenschutz und Sicherheit, Mikrofon prüfen. Auf dem Mac: Systemeinstellungen, Datenschutz & Sicherheit, Mikrofon, und die App erlauben. Denk auch an Stummtasten am Headset und am Laptop.',
+      },
       {
         q: 'Der Test sagt „Dein Mikrofon wird gerade verwendet“. Was bedeutet das?',
         a: 'Dein Browser hat das Mikrofon gefunden, konnte es aber nicht öffnen, meist weil ein anderes Programm es exklusiv belegt. Schließe Meeting-Apps, Voice-Chat und Aufnahmesoftware und klick dann auf Erneut versuchen. Unter Windows gibt ein Neustart des Computers ein hängendes Mikrofon frei.',
@@ -312,7 +359,7 @@ export const deMore: Record<string, PageTranslation> = {
       },
       {
         q: 'Die Anzeige bewegt sich nicht. Was nun?',
-        a: 'Prüf den Stummschalter am Headset und eine Mikrofon-aus-Taste am Laptop. Stell dann sicher, dass im Menü das richtige Mikrofon gewählt ist und dass Browser und Betriebssystem den Mikrofonzugriff erlauben.',
+        a: 'Prüf den Stummschalter am Headset und eine Mikrofon-aus-Taste am Laptop. Stell dann sicher, dass im Menü das richtige Mikrofon gewählt ist und dass Browser und Betriebssystem den Mikrofonzugriff erlauben. Hilft das nicht, geh die Anleitung [Mikrofon funktioniert nicht](/fix/mic-not-working) durch.',
       },
       {
         q: 'Mein Mikrofon funktioniert hier, aber in meiner Anruf-App hört man mich nicht.',
