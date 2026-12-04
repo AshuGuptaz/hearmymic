@@ -229,11 +229,12 @@ export const tests: PageData[] = [
 
   {
     slug: "mic-test-with-playback",
+    updated: "2026-12-04",
     group: "test",
     tool: "mic",
     nav: "Mic test with playback",
     blurb: "Record 5 seconds and listen back to hear how you really sound.",
-    title: "Mic Test With Playback: Record and Hear Yourself",
+    title: "Mic Test With Playback: Record Yourself and Listen Back",
     description:
       "Record a 5 second clip and play it back to hear exactly how your microphone sounds. Free mic test with playback, right in your browser.",
     h1: "Mic test with playback",
@@ -319,6 +320,7 @@ export const tests: PageData[] = [
 
   {
     slug: "hear-yourself-mic-test",
+    updated: "2026-12-04",
     group: "test",
     tool: "mic",
     nav: "Hear yourself mic test",
@@ -327,7 +329,7 @@ export const tests: PageData[] = [
     description:
       "Hear your own microphone in real time. Switch on live monitoring to check your sound, your headset and your levels as you speak. Free and private.",
     h1: "Hear yourself mic test",
-    lede: "Switch on “Hear yourself live” to listen to your microphone in real time. Put on headphones first.",
+    lede: "Switch on “Hear yourself live” to hear your own voice through your mic in real time. Put on headphones first.",
     introTitle: "Live monitoring, right in your browser",
     intro: [
       "Sometimes you don’t want a recording. You want to hear your mic as you speak, so you can move it around, adjust the volume and notice problems the moment they happen. The “Hear yourself live” switch sends your microphone straight to your headphones while the test is running.",
@@ -374,6 +376,14 @@ export const tests: PageData[] = [
       },
     ],
     faqs: [
+      {
+        q: "How do I hear myself on my mic?",
+        a: "Put on headphones, press “Test my mic” on this page, and switch on “Hear yourself live”. You’ll hear your own voice as you speak. To hear yourself all the time, in games and calls too, turn on mic monitoring (also called sidetone) in Windows or your headset’s software. Our guide to [hearing your mic in your headphones](/fix/hear-my-mic-in-headphones) shows how.",
+      },
+      {
+        q: "Can I hear myself without headphones?",
+        a: "Not live. Through speakers, the mic picks up its own sound and it builds into a howl. Use the 5 second recording instead: it plays back after you’ve stopped talking, so there’s nothing to feed back. The [mic test with playback](/mic-test-with-playback) page explains how to get the most from it.",
+      },
       {
         q: "Why should I use headphones for this test?",
         a: "Without them, your microphone picks up its own sound from your speakers, which is amplified and picked up again. That loop turns into a loud howl within a second or two. Headphones keep the sound out of the mic.",

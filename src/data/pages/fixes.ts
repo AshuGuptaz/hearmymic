@@ -381,6 +381,7 @@ export const fixes: PageData[] = [
 
   {
     slug: "fix/hear-my-mic-in-headphones",
+    updated: "2026-12-04",
     group: "fix",
     tool: "mic",
     nav: "Hear my mic in headphones",
@@ -419,6 +420,10 @@ export const fixes: PageData[] = [
       },
     ],
     faqs: [
+      {
+        q: "What is mic monitoring?",
+        a: "Mic monitoring, also called sidetone or microphone monitoring, plays a little of your own voice back into your headphones while you talk. Other people don’t hear it. It stops you talking too loudly with closed headphones on, and it lets you hear what your mic is picking up. You can switch it on in Windows, in many headset apps, on consoles, or try it right now with the live monitor on this page.",
+      },
       {
         q: "Why is there a delay when I hear myself?",
         a: "Software monitoring, including the browser option and Windows’ “Listen to this device”, routes sound through your computer’s audio system, which adds a short delay. Hardware monitoring built into headsets, USB mics and interfaces skips the computer and has no delay you can hear.",
