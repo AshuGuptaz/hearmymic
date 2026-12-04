@@ -507,6 +507,7 @@ export const tests: PageData[] = [
 
   {
     slug: "webcam-test",
+    updated: "2026-12-04",
     group: "test",
     tool: "camera",
     nav: "Webcam test",
@@ -566,8 +567,28 @@ export const tests: PageData[] = [
     ],
     faqs: [
       {
-        q: "Is my webcam test private?",
-        a: "Yes. The video is drawn on your own screen and goes nowhere else. Nothing is recorded, saved or sent to a server. The camera turns off when you press Stop or leave the page.",
+        q: "What is a webcam test?",
+        a: "A webcam test opens your camera and shows you a live preview, so you can check that it works and how you look before a call, a stream or an online exam. This one runs in your browser: press the button, allow the camera, and you’ll see yourself in a second or two, along with the resolution your camera is sending.",
+      },
+      {
+        q: "Are webcam tests safe? Is my test private?",
+        a: "This one is. The video is drawn on your own screen and goes nowhere else. Nothing is recorded, saved or sent to a server. The camera turns off when you press Stop or leave the page. In general, only allow camera access on sites you trust, and check that the camera light goes off when you’re done.",
+      },
+      {
+        q: "Do webcams record audio?",
+        a: "Most webcams have a built-in microphone, so they can pick up sound as well as video. That’s why this test also shows a microphone level next to the preview. Nothing is recorded here, and in your meeting app you can choose the webcam’s mic or a different one, such as a headset.",
+      },
+      {
+        q: "How can I tell if my camera is on or watching me?",
+        a: "Look for the camera light next to the lens, which comes on whenever the camera is in use on most laptops and webcams. Your system shows it too: a camera icon in the Windows 11 taskbar, a camera indicator in the Mac menu bar and Control Center, and a green dot at the top of the screen on iPhone and Android. Windows also lists the apps that recently used the camera under Settings, Privacy & security, Camera. If the light is on and you don’t know why, close apps one by one until it turns off.",
+      },
+      {
+        q: "How do I check my webcam before an online exam?",
+        a: "Run this test first to make sure the camera works and your face is clearly lit and in frame. Then close other apps that might grab the camera, such as Zoom or Teams, because many exam and proctoring tools can’t share it. Finally, run the exam software’s own system check, since it needs its own camera permission in your browser or system settings.",
+      },
+      {
+        q: "How do I use my phone as a webcam?",
+        a: "With an iPhone and a Mac, use Continuity Camera: your Mac can pick the iPhone as a camera in apps like FaceTime and Zoom when both are signed in to the same Apple ID. On Windows 11, you can link an Android phone and use it as a camera through Phone Link and the Mobile devices settings. Some Android phones can also work as a USB webcam when plugged in. Once it’s connected, choose the phone in the Camera menu on this page to check it.",
       },
       {
         q: "Why is my webcam not working in the test?",
