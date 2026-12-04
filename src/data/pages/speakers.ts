@@ -132,13 +132,14 @@ export const speakers: PageData[] = [
 
   {
     slug: "left-right-speaker-test",
+    updated: "2026-12-04",
     group: "speaker",
     tool: "speaker",
     nav: "Left right speaker test",
     blurb: "Check that left and right channels play from the right side.",
-    title: "Left Right Speaker Test: Check Stereo Channels Online",
+    title: "Left Right Speaker & Headphone Test: Check Stereo Online",
     description:
-      "Free left and right speaker test. Play sound through one channel at a time to find swapped, dead or mono speakers and headphones. Runs in your browser.",
+      "Free left and right speaker and headphone test. Play sound through one stereo channel at a time to find swapped, dead or mono sides. No download.",
     h1: "Left right speaker test",
     lede: "Press Left, then Right. Each sound should come from only that side. It’s free and nothing is downloaded.",
     introTitle: "Is your left speaker really on the left?",
@@ -213,6 +214,18 @@ export const speakers: PageData[] = [
       {
         q: "Does it work for headphones and earbuds?",
         a: "Yes. Press Left and check that only your left ear hears it, then press Right. For Bluetooth earbuds, test each earbud separately by wearing only one.",
+      },
+      {
+        q: "Is this a stereo or 2 channel speaker test?",
+        a: "Yes. It tests the two channels of a stereo output, left and right, one at a time and together. It doesn’t test surround sound: a 5.1 or 7.1 system has more channels, and a browser only sends stereo to it, so use your receiver’s or system’s own speaker setup test for those.",
+      },
+      {
+        q: "Can I download a left right test MP3?",
+        a: "There’s no file to download, and you don’t need one: the test makes its sounds live in your browser, so it works on any phone, tablet or computer with a browser. For a device without a browser, such as a car stereo, play any track you know well and listen for instruments that sit clearly on one side.",
+      },
+      {
+        q: "Can I test left and right with music?",
+        a: "You can, but a test tone is clearer. Most music plays on both sides at once, so a swapped or weak channel is easy to miss. Use Left and Right first, then the left to right sweep, which moves one sound across so you can hear the stereo image directly. The noise option is easier to place than the tone if you find the tone hard to locate.",
       },
       {
         q: "Is there anything to install?",
