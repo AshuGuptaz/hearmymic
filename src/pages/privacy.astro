@@ -2,7 +2,7 @@
 import TextPage from '../components/TextPage.astro';
 import { site } from '../data/site';
 
-const updated = new Intl.DateTimeFormat('en-US', { dateStyle: 'long' }).format(new Date('2026-11-29'));
+const updated = new Intl.DateTimeFormat('en-US', { dateStyle: 'long' }).format(new Date('2026-12-10'));
 ---
 
 <TextPage
@@ -19,6 +19,7 @@ const updated = new Intl.DateTimeFormat('en-US', { dateStyle: 'long' }).format(n
     <li>Your audio and video never leave your device. Nothing you say or show is uploaded, stored or shared.</li>
     <li>There are no accounts and we don’t ask for your name or email address.</li>
     <li>The site shows ads from Google AdSense and may use analytics from Google. These use cookies. Details are below.</li>
+    <li>The HearMyMic Chrome extension collects no data at all, and has no ads or analytics.</li>
   </ul>
 
   <h2>Microphone and camera</h2>
@@ -42,6 +43,28 @@ const updated = new Intl.DateTimeFormat('en-US', { dateStyle: 'long' }).format(n
     If you use the light or dark mode button, your choice is saved in your browser’s local storage so the site looks the
     same on your next visit. It contains no personal information.
   </p>
+
+  <h2>HearMyMic Chrome extension</h2>
+  <p>
+    The HearMyMic extension for Chrome works the same way as the tests on this site: audio and video are processed on
+    your device and are never uploaded, stored on a server or shared. A recording exists only in memory until you close
+    the extension or the page.
+  </p>
+  <ul>
+    <li>The extension collects no personal data, contains no ads and no analytics, and doesn’t track what you browse.</li>
+    <li>
+      Chrome asks for microphone or camera access only when you start a test. You can withdraw it at any time in Chrome
+      settings, under Privacy and security, Site settings, Microphone or Camera.
+    </li>
+    <li>
+      It saves only your choice of microphone, camera and tab in the extension’s local storage, so the same device is
+      selected next time. This never leaves your computer.
+    </li>
+    <li>
+      Links from the extension to this website carry a source tag (utm_source=chrome-extension) so we can count visits
+      from the extension. Those visits are covered by the rest of this policy.
+    </li>
+  </ul>
 
   <h2>Analytics</h2>
   <p>

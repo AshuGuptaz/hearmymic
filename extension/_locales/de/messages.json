@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "HearMyMic – Mikrofon- & Webcam-Test"
+  },
+  "extDesc": {
+    "message": "Mikrofon, Webcam und Lautsprecher mit einem Klick testen. Live-Pegel, Aufnahme mit Wiedergabe, Kamerabild. Nichts wird hochgeladen."
+  },
+  "actionTitle": {
+    "message": "Mikrofon testen"
+  },
+  "shortcutDesc": {
+    "message": "Mikrofon testen"
+  }
+}

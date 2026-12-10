@@ -1,0 +1,49 @@
+body { width: 360px; padding: 14px 14px 12px; display: grid; gap: 12px; }
+
+.icon-btn {
+  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px;
+  border: 0; background: transparent; color: var(--muted); cursor: pointer;
+  transition: background-color .15s, color .15s;
+}
+.icon-btn:hover { background: var(--blue-soft); color: var(--blue); }
+.icon-btn svg { width: 18px; height: 18px; }
+
+/* Segmented tabs with a sliding indicator */
+.tabs {
+  position: relative; display: grid; grid-template-columns: repeat(3, 1fr);
+  padding: 4px; border-radius: 12px; background: var(--blue-soft);
+}
+.tabs [role='tab'] {
+  position: relative; z-index: 1; border: 0; background: none; padding: 7px 0; border-radius: 9px;
+  font-weight: 600; font-size: 13px; color: var(--muted); cursor: pointer; transition: color .2s;
+}
+.tabs [role='tab'][aria-selected='true'] { color: var(--blue); }
+.tabs .indicator {
+  position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 3);
+  border-radius: 9px; background: var(--card); box-shadow: 0 1px 3px rgb(0 0 0 / .12);
+  transform: translateX(calc(var(--i, 0) * 100%)); transition: transform .28s var(--ease);
+}
+
+.panel { min-height: 228px; align-content: start; }
+.stack.tight { gap: 4px; }
+.visual { --ring-size: 172px; margin: 2px 0 -4px; }
+
+.ask { display: grid; gap: 8px; justify-items: center; text-align: center; padding: 18px 8px 6px; }
+.ask-icon {
+  width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--blue-soft); color: var(--blue); animation: pop .35s var(--ease) both;
+}
+.ask-icon svg { width: 22px; height: 22px; }
+.ask .btn { margin-top: 4px; }
+@keyframes pop { from { transform: scale(.6); opacity: 0; } }
+
+.video-wrap { position: relative; }
+.chip.overlay {
+  position: absolute; left: 8px; bottom: 8px; background: rgb(15 23 42 / .7); color: #fff;
+  backdrop-filter: blur(4px);
+}
+.toggle { gap: 4px; white-space: nowrap; }
+.tip { text-align: center; margin-top: -4px; }
+.error .row { flex-wrap: wrap; }
+
+footer { border-top: 1px solid var(--line); padding-top: 10px; }

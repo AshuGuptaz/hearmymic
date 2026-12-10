@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Allow mic &amp; camera – HearMyMic</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="grant.css">
+</head>
+<body>
+  <main class="card enter">
+    <div class="brand"><img src="icons/icon48.png" alt=""> HearMyMic</div>
+
+    <div id="asking" class="stack">
+      <div class="badge pulse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4"/></svg></div>
+      <h1>Choose “Allow” in Chrome’s prompt</h1>
+      <p class="muted">Look near the address bar. This is needed only once, so the HearMyMic popup can test your mic and camera.</p>
+      <button id="ask" class="btn">Show the prompt again</button>
+    </div>
+
+    <div id="done" class="stack" hidden>
+      <div class="badge ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="check" d="m5 12 5 5L20 7"/></svg></div>
+      <h1>All set!</h1>
+      <p>Click the <strong>HearMyMic</strong> icon in your toolbar to start testing.</p>
+      <p class="muted small">Don’t see it? Click the puzzle-piece icon next to the address bar, then the pin next to HearMyMic.</p>
+      <p class="muted small" id="closing">This tab closes in <span id="count">5</span> seconds. <button id="stay" class="link">Keep it open</button></p>
+      <a class="btn secondary" href="test.html">Or test everything on this page</a>
+    </div>
+
+    <div id="denied" class="stack" hidden>
+      <div class="badge bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></div>
+      <h1 id="denied-title">Access was blocked</h1>
+      <p>Open Chrome’s settings, find <strong>HearMyMic</strong> under “Not allowed”, change it to <strong>Allow</strong>, then come back and press <strong>Try again</strong>.</p>
+      <div class="row">
+        <button id="open-mic-settings" class="btn">Microphone settings</button>
+        <button id="open-cam-settings" class="btn secondary">Camera settings</button>
+      </div>
+      <p class="muted small" id="denied-extra">If Chrome doesn’t ask at all, your computer may be blocking it: on Windows, check Settings → Privacy &amp; security → Microphone; on a Mac, System Settings → Privacy &amp; Security → Microphone.</p>
+      <button id="retry" class="btn secondary">Try again</button>
+    </div>
+  </main>
+  <script type="module" src="grant.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "HearMyMic – 마이크 & 웹캠 테스트"
+  },
+  "extDesc": {
+    "message": "클릭 한 번으로 마이크, 웹캠, 스피커를 테스트하세요. 실시간 음량 표시, 녹음 및 재생, 카메라 미리보기. 아무것도 업로드되지 않습니다."
+  },
+  "actionTitle": {
+    "message": "마이크 테스트"
+  },
+  "shortcutDesc": {
+    "message": "마이크 테스트"
+  }
+}

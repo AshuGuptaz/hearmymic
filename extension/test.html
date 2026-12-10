@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mic, webcam &amp; speaker test – HearMyMic</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="icons/icon48.png" alt=""> HearMyMic</div>
+    <a id="site" target="_blank" rel="noopener" class="small">hearmymic.com</a>
+  </header>
+
+  <main>
+    <div class="intro enter">
+      <h1>Mic, webcam &amp; speaker test</h1>
+      <p class="muted">Everything runs in your browser. Nothing is uploaded, and recordings disappear when you close this page.</p>
+    </div>
+
+    <section class="card enter" aria-labelledby="mic-h">
+      <h2 id="mic-h">Microphone</h2>
+
+      <div id="mic-idle" class="stack">
+        <button id="mic-start" class="btn big">Test my microphone</button>
+        <p class="muted small">Chrome will ask for permission. Choose “Allow”.</p>
+      </div>
+
+      <div id="mic-live" class="stack" hidden>
+        <div class="mic-top">
+          <div class="visual"><canvas id="ring"></canvas><div class="ring-icon" id="ring-icon"></div></div>
+          <div class="stack side">
+            <div class="readout start">
+              <p id="mic-status" class="status" role="status" aria-live="polite" data-state="idle">Starting…</p>
+              <span id="mic-db" class="muted db big-db">–∞ dB</span>
+            </div>
+            <select id="mic-device" aria-label="Microphone"></select>
+          </div>
+        </div>
+        <div class="row wrap">
+          <button id="mic-rec" class="btn"><span class="fill"></span><span class="label">Record 5 seconds</span></button>
+          <button id="mic-monitor" class="btn secondary" aria-pressed="false">Hear myself</button>
+          <label class="small muted row">Delay
+            <select id="mic-delay" class="narrow">
+              <option value="0">None</option>
+              <option value="0.5">0.5 s</option>
+              <option value="1" selected>1 s</option>
+              <option value="2">2 s</option>
+              <option value="3">3 s</option>
+            </select>
+          </label>
+        </div>
+        <p id="monitor-tip" class="small muted" hidden>Use headphones. With speakers, the sound can loop and squeal.</p>
+        <audio id="mic-playback" controls hidden></audio>
+
+        <details>
+          <summary class="small">Microphone details</summary>
+          <dl id="mic-info" class="info"></dl>
+        </details>
+      </div>
+
+      <div id="mic-err" class="error" hidden>
+        <strong id="mic-err-title"></strong>
+        <p id="mic-err-body"></p>
+        <div class="row">
+          <button id="mic-settings" class="btn" hidden>Open Chrome settings</button>
+          <button id="mic-retry" class="btn secondary">Try again</button>
+          <a id="mic-err-fix" class="small" target="_blank" rel="noopener">How to fix it</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card enter" aria-labelledby="cam-h">
+      <h2 id="cam-h">Webcam</h2>
+      <div class="row wrap">
+        <button id="cam-start" class="btn">Start camera</button>
+        <button id="cam-stop" class="btn secondary" hidden>Stop camera</button>
+        <select id="cam-device" class="grow" hidden aria-label="Camera"></select>
+        <label id="mirror-wrap" class="small muted row" hidden><input id="mirror" type="checkbox" checked> Mirror</label>
+      </div>
+      <div class="video-wrap" id="cam-wrap" hidden>
+        <video id="cam-video" class="preview mirror" autoplay playsinline muted></video>
+        <span id="cam-info" class="chip overlay"></span>
+      </div>
+      <div id="cam-err" class="error" hidden>
+        <strong id="cam-err-title"></strong>
+        <p id="cam-err-body"></p>
+        <div class="row"><button id="cam-settings" class="btn" hidden>Open Chrome settings</button></div>
+      </div>
+    </section>
+
+    <section class="card enter" aria-labelledby="spk-h">
+      <h2 id="spk-h">Speakers &amp; headphones</h2>
+      <p class="muted small">Press a button. You should hear a short tone from that side only.</p>
+      <div class="row spk-row">
+        <button class="btn secondary spk" data-pan="-1">Left</button>
+        <button class="btn secondary spk" data-pan="0">Both</button>
+        <button class="btn secondary spk" data-pan="1">Right</button>
+      </div>
+    </section>
+
+    <p class="center small">
+      <a id="guides" target="_blank" rel="noopener">Mic not working? Step-by-step fixes on hearmymic.com</a>
+    </p>
+  </main>
+
+  <script type="module" src="test.js"></script>
+</body>
+</html>

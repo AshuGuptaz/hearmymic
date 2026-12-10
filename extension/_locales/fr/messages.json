@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "HearMyMic – Test micro et webcam"
+  },
+  "extDesc": {
+    "message": "Testez micro, webcam et haut-parleurs en un clic. Niveau en direct, enregistrement et écoute, aperçu caméra. Rien n'est envoyé."
+  },
+  "actionTitle": {
+    "message": "Tester le micro"
+  },
+  "shortcutDesc": {
+    "message": "Tester le micro"
+  }
+}

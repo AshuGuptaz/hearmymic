@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>HearMyMic</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="row">
+    <div class="brand grow"><img src="icons/icon48.png" alt=""> HearMyMic</div>
+    <button id="full" class="icon-btn" title="Open the full test page in a tab" aria-label="Open the full test page in a tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+    </button>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Test">
+    <button role="tab" id="tab-mic" data-tab="mic" aria-controls="p-mic">Mic</button>
+    <button role="tab" id="tab-cam" data-tab="cam" aria-controls="p-cam">Camera</button>
+    <button role="tab" id="tab-spk" data-tab="spk" aria-controls="p-spk">Speakers</button>
+    <span class="indicator" aria-hidden="true"></span>
+  </nav>
+
+  <!-- Microphone -->
+  <section id="p-mic" role="tabpanel" aria-labelledby="tab-mic" class="panel" hidden>
+    <div id="mic-ask" class="ask" hidden></div>
+
+    <div id="mic-live" class="stack" hidden>
+      <div class="visual"><canvas id="ring"></canvas><div class="ring-icon" id="ring-icon"></div></div>
+      <div class="readout">
+        <p id="status" class="status" role="status" aria-live="polite" data-state="idle">Starting…</p>
+        <span id="db" class="muted small db">–∞ dB</span>
+      </div>
+      <select id="mic-device" aria-label="Microphone"></select>
+      <div class="row">
+        <button id="rec" class="btn grow"><span class="fill"></span><span class="label">Record 5 seconds</span></button>
+        <button id="monitor" class="btn secondary" aria-pressed="false" title="Play your mic through your speakers or headphones, 1 second late">Hear myself</button>
+      </div>
+      <p id="monitor-tip" class="small muted tip" hidden>Use headphones – with speakers the sound can loop and squeal.</p>
+      <audio id="playback" controls hidden></audio>
+    </div>
+
+    <div id="mic-err" class="error" hidden>
+      <strong id="mic-err-title"></strong>
+      <p id="mic-err-body" class="small"></p>
+      <div class="row">
+        <button id="mic-settings" class="btn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Open Chrome settings</span></button>
+        <button id="mic-retry" class="btn secondary">Try again</button>
+        <a id="mic-err-fix" class="small" target="_blank" rel="noopener">How to fix it</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Camera -->
+  <section id="p-cam" role="tabpanel" aria-labelledby="tab-cam" class="panel" hidden>
+    <div id="cam-ask" class="ask" hidden></div>
+
+    <div id="cam-live" class="stack" hidden>
+      <div class="video-wrap">
+        <video id="video" class="preview mirror" autoplay muted playsinline></video>
+        <span id="cam-info" class="chip overlay"></span>
+      </div>
+      <div class="row">
+        <select id="cam-device" class="grow" aria-label="Camera"></select>
+        <label class="small muted row toggle"><input id="mirror" type="checkbox" checked> Mirror</label>
+      </div>
+    </div>
+
+    <div id="cam-err" class="error" hidden>
+      <strong id="cam-err-title"></strong>
+      <p id="cam-err-body" class="small"></p>
+      <div class="row">
+        <button id="cam-settings" class="btn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Open Chrome settings</span></button>
+        <button id="cam-retry" class="btn secondary">Try again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Speakers -->
+  <section id="p-spk" role="tabpanel" aria-labelledby="tab-spk" class="panel stack" hidden>
+    <p class="muted small">Press a button. You should hear a short tone from that side only. Check headphones are on the right way round.</p>
+    <div class="row">
+      <button class="btn secondary spk" data-pan="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>Left</button>
+      <button class="btn secondary spk" data-pan="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>Both</button>
+      <button class="btn secondary spk" data-pan="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="transform:scaleX(-1)"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>Right</button>
+    </div>
+  </section>
+
+  <footer class="row">
+    <a id="guides" class="small grow" target="_blank" rel="noopener">Not working? Step-by-step fixes</a>
+    <span id="shortcut" class="muted small">Nothing is uploaded</span>
+  </footer>
+
+  <template id="ask-tpl">
+    <div class="ask-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+    <strong>Allow access once</strong>
+    <p class="small muted">Chrome can't show its permission prompt inside this popup, so it opens a tab one time only. After that, every test runs right here.</p>
+    <button class="btn allow">Allow mic &amp; camera</button>
+  </template>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

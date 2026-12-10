@@ -4,3 +4,7 @@ dist/
 .DS_Store
 .env
 .wrangler/
+
+# Chrome Web Store build outputs (regenerate from extension/)
+extension-store/*.zip
+extension-store/*.png

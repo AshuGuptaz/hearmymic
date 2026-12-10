@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "HearMyMic – マイク＆Webカメラテスト"
+  },
+  "extDesc": {
+    "message": "ワンクリックでマイク・Webカメラ・スピーカーをテスト。リアルタイムの音量メーター、録音と再生、カメラのプレビュー。データは一切アップロードされません。"
+  },
+  "actionTitle": {
+    "message": "マイクをテスト"
+  },
+  "shortcutDesc": {
+    "message": "マイクをテスト"
+  }
+}

@@ -1,0 +1,144 @@
+:root {
+  --blue: #2563eb;
+  --blue-dark: #1d4ed8;
+  --blue-soft: #eef2ff;
+  --blue-soft-hover: #e0e7ff;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --track: #e2e8f0;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --ok: #16a34a;
+  --ok-soft: #dcfce7;
+  --warn: #d97706;
+  --warn-soft: #fef3c7;
+  --bad: #dc2626;
+  --bad-soft: #fef2f2;
+  --bad-line: #fecaca;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --ring-a: #2563eb;
+  --ring-b: #38bdf8;
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --blue: #3b82f6;
+    --blue-dark: #2563eb;
+    --blue-soft: #1e293b;
+    --blue-soft-hover: #273449;
+    --ink: #e2e8f0;
+    --muted: #94a3b8;
+    --line: #1e293b;
+    --track: #1e293b;
+    --bg: #0b1120;
+    --card: #0f172a;
+    --ok: #22c55e;
+    --ok-soft: #052e16;
+    --warn: #f59e0b;
+    --warn-soft: #3b2a06;
+    --bad: #f87171;
+    --bad-soft: #2a0f12;
+    --bad-line: #7f1d1d;
+    --ring-a: #3b82f6;
+    --ring-b: #67e8f9;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--card); }
+h1, h2, h3, p { margin: 0; }
+a { color: var(--blue); }
+button, select { font: inherit; color: inherit; }
+
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+.brand img { width: 24px; height: 24px; border-radius: 6px; }
+
+.btn {
+  position: relative; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  border: 0; border-radius: 10px; padding: 9px 14px; cursor: pointer;
+  background: var(--blue); color: #fff; font-weight: 600; text-decoration: none;
+  transition: background-color .15s, transform .1s var(--ease), opacity .15s;
+}
+.btn:hover { background: var(--blue-dark); }
+.btn:active { transform: scale(.97); }
+.btn:disabled { cursor: default; }
+.btn.secondary { background: var(--blue-soft); color: var(--blue); }
+.btn.secondary:hover { background: var(--blue-soft-hover); }
+.btn[aria-pressed='true'], .btn[aria-pressed='true']:hover { background: var(--blue); color: #fff; }
+.btn:focus-visible, select:focus-visible, [role='tab']:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--blue) 45%, transparent); outline-offset: 2px;
+}
+/* Recording: a bar fills the button over 5 seconds. */
+.btn .fill {
+  position: absolute; inset: 0; transform-origin: left; transform: scaleX(0);
+  background: rgb(255 255 255 / .22);
+}
+.btn.recording { background: var(--bad); }
+.btn.recording .fill { animation: fill 5s linear forwards; }
+.btn > span:not(.fill) { position: relative; }
+@keyframes fill { to { transform: scaleX(1); } }
+
+select {
+  width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--card);
+}
+
+/* Status pill */
+.status {
+  display: inline-flex; align-items: center; gap: 8px; width: fit-content;
+  padding: 4px 10px; border-radius: 999px; font-weight: 600; font-size: 13px;
+  background: var(--blue-soft); color: var(--muted);
+  transition: background-color .25s, color .25s;
+}
+.status::before {
+  content: ''; width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none;
+}
+.status[data-state='ok'] { background: var(--ok-soft); color: var(--ok); }
+.status[data-state='ok']::before { animation: blink 1.6s ease-in-out infinite; }
+.status[data-state='loud'] { background: var(--warn-soft); color: var(--warn); }
+@keyframes blink { 50% { opacity: .35; } }
+
+/* Voice ring: canvas with the mic icon centred on top. */
+.visual { position: relative; display: grid; place-items: center; }
+.visual canvas { width: var(--ring-size, 180px); height: var(--ring-size, 180px); display: block; }
+.visual .ring-icon { position: absolute; color: #fff; pointer-events: none; }
+.visual .ring-icon svg { width: calc(var(--ring-size, 180px) * .15); height: calc(var(--ring-size, 180px) * .15); display: block; }
+.readout { display: grid; justify-items: center; gap: 4px; }
+.readout .db { font-variant-numeric: tabular-nums; }
+
+.error { border: 1px solid var(--bad-line); background: var(--bad-soft); border-radius: 12px; padding: 12px; display: grid; gap: 6px; }
+.error strong { color: var(--bad); }
+
+.muted { color: var(--muted); }
+.small { font-size: 12px; }
+.row { display: flex; gap: 8px; align-items: center; }
+.grow { flex: 1; min-width: 0; }
+.stack { display: grid; gap: 10px; }
+[hidden] { display: none !important; }
+audio { width: 100%; height: 36px; }
+
+/* Entrances */
+.enter { animation: enter .22s var(--ease) both; }
+@keyframes enter { from { opacity: 0; transform: translateY(6px); } }
+
+/* Speaker buttons ripple while the tone plays. */
+.spk { flex: 1; flex-direction: column; padding: 12px 8px; gap: 4px; }
+.spk svg { width: 22px; height: 22px; }
+.spk.playing::after {
+  content: ''; position: absolute; left: 50%; top: 50%; width: 24px; height: 24px; margin: -12px;
+  border-radius: 50%; border: 2px solid var(--blue); animation: ripple 1s ease-out;
+}
+@keyframes ripple { to { transform: scale(5); opacity: 0; } }
+
+video.preview {
+  width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; background: #000; display: block;
+}
+video.mirror { transform: scaleX(-1); }
+.chip { font-size: 12px; padding: 3px 8px; border-radius: 999px; background: var(--blue-soft); color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

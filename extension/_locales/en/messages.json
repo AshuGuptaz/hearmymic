@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "HearMyMic – Mic & Webcam Test"
+  },
+  "extDesc": {
+    "message": "Check your microphone, webcam and speakers in one click. Live mic meter, record and play back, camera preview. Nothing is uploaded."
+  },
+  "actionTitle": {
+    "message": "Test your mic"
+  },
+  "shortcutDesc": {
+    "message": "Open HearMyMic"
+  }
+}
